@@ -1,5 +1,7 @@
 # "MiniRun3"
 
+## Planned changes
+
 * include truth information from Andrew
 * update event ID scheme as discussed in calibration channel
 * Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
