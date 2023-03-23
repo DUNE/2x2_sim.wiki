@@ -1,0 +1,11 @@
+# "MiniRun3"
+
+* include truth information from Andrew
+* update event ID scheme as discussed in calibration channel
+* Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
+* * this was done because the rest of the simulation expects the event to start at t0=0 and then an event time is assigned separately at the end
+* ndlar_flow step
+* run validation automatically?
+* update the light configuration to what Module 1-3 used
+* * Livio said in 2x2 all the LRS will be run with 62.5MHz, (16bit or 14bit to be confirmed) not 100MHz as currently configured by default in larnd-sim. The length of the readout window is undecided, but will be the same for all the modules. They intend to keep the readout window long so to capture delayed decay Michel or so, but the constraint would be data size. The longest limit for LRS readout window is 16.384 us.
+* the new LUT
