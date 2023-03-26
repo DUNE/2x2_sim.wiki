@@ -12,8 +12,8 @@
 * [Matt]   run validation automatically?
 * [Yifan]  update the light configuration to what Module 1-3 used
 * * Livio said in 2x2 all the LRS will be run with 62.5MHz, (16bit or 14bit to be confirmed) not 100MHz as currently configured by default in larnd-sim. The length of the readout window is undecided, but will be the same for all the modules. They intend to keep the readout window long so to capture delayed decay Michel or so, but the constraint would be data size. The longest limit for LRS readout window is 16.384 us.
+* * point install_larnd_sim.sh to version with new light config
 * [Yifan]  (check on) the new LUT
-* * use larnd-sim version with new light config
 * * point simulate_pixels.py to new LUT
 * [Matt] Larger files
 * [Matt] FHC
