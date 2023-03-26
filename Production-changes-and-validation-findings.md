@@ -19,6 +19,8 @@
 * [Matt] FHC
 * [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s?
+* [Matt] larnd-sim: Allow fixed random seed (for reproducibility)
+* * Currently always does `SEED = int(time())`
 
 # MiniRun4
 
