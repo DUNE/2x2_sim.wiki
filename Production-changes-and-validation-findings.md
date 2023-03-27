@@ -21,6 +21,7 @@
 * * pi0s?
 * [Matt] larnd-sim: Allow fixed random seed (for reproducibility)
 * * Currently always does `SEED = int(time())`
+* * Verify that this actually makes larnd-sim reproducible
 
 # MiniRun4
 
