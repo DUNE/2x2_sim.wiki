@@ -2,22 +2,22 @@
 
 ## Planned changes
 
-* *DONE* [Andrew] include truth information from Andrew
-* *WIP* [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
+* **DONE** [Andrew] include truth information from Andrew
+* **WIP** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
-* *ALMOST?* [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
+* **ALMOST?** [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
 * * this was done because the rest of the simulation expects the event to start at t0=0 and then an event time is assigned separately at the end
 * [Matt]   ndlar_flow step
 * [Matt]   run validation automatically?
-* *DONE* (need to merge) [Yifan]  update the light configuration to what Module 1-3 used
+* **DONE** (need to merge) [Yifan]  update the light configuration to what Module 1-3 used
 * * Livio said in 2x2 all the LRS will be run with 62.5MHz, (16bit or 14bit to be confirmed) not 100MHz as currently configured by default in larnd-sim. The length of the readout window is undecided, but will be the same for all the modules. They intend to keep the readout window long so to capture delayed decay Michel or so, but the constraint would be data size. The longest limit for LRS readout window is 16.384 us.
 * * point install_larnd_sim.sh to version with new light config
-* *DONE* (need to merge, see below) [Yifan]  (check on) the new LUT
+* **DONE** (need to merge, see below) [Yifan]  (check on) the new LUT
 * * point simulate_pixels.py to new LUT
-* *WIP* [Matt] Larger files
+* **WIP** [Matt] Larger files
 * [Matt] FHC
-* *DONE* [Matt] edep-sim: Don't save events with empty SegmentDetectors
+* **DONE** [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s? Now treated like gammas and neutrons in `MarkTrajectories`
 * [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
 * * Currently always does `SEED = int(time())`
@@ -29,6 +29,9 @@
 * edep-sim singles files contain sequential event IDs
 * * Rewritten from the original GENIE event IDs so we don't have "gaps" from all of the (rock) events that leave no hits
 * * Pass-thru GENIE tree contains consistently rewritten EvtNum, equal # of entries to EDepSimEvents
+* edep-sim spill files contain rewritten event IDs that are globally unique (within the production)
+* * bit-shifted function of (isRock, fluxFileID, randomSeed, eventIDfromSinglesFile)
+* * note that each singles file is parameterized by (isRock, fluxFileID, randomSeed)
 * edep-sim spill ROOT files now contain "absolute" timing, with spills separated by 1.2s
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
