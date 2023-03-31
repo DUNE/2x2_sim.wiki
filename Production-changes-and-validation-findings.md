@@ -29,7 +29,9 @@
 * edep-sim singles files contain sequential event IDs
 * * Rewritten from the original GENIE event IDs so we don't have "gaps" from all of the (rock) events that leave no hits
 * * Pass-thru GENIE tree contains consistently rewritten EvtNum, equal # of entries to EDepSimEvents
-* edep-sim spill files contain rewritten event IDs that are globally unique (within the production)
+* edep-sim spill files no longer map 1-to-1 to (rock, nu) pairs of singles files
+* * Now we chain together singles files when spill building. Previously: 10,240 spill files. Now: 1,024.
+* edep-sim spill files (and everything downstream) contain rewritten event IDs that are globally unique (within the production)
 * * bit-shifted function of (isRock, fluxFileID, randomSeed, eventIDfromSinglesFile)
 * * note that each singles file is parameterized by (isRock, fluxFileID, randomSeed)
 * edep-sim spill ROOT files now contain "absolute" timing, with spills separated by 1.2s
