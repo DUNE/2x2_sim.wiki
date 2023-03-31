@@ -6,6 +6,7 @@
 * **WIP** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
+* **WIP** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
 * **ALMOST?** [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
 * * this was done because the rest of the simulation expects the event to start at t0=0 and then an event time is assigned separately at the end
 * [Matt]   ndlar_flow step
@@ -17,8 +18,9 @@
 * * point simulate_pixels.py to new LUT
 * **WIP** [Matt] Larger files
 * [Matt] FHC
-* **DONE** [Matt] edep-sim: Don't save events with empty SegmentDetectors
+* **DONE** (but see below) [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s? Now treated like gammas and neutrons in `MarkTrajectories`
+* * **TODO** rebuild container and point scripts to it
 * [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
 * * Currently always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
