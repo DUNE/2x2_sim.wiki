@@ -23,7 +23,7 @@
 * * Currently always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
 
-## File format difference
+## File format differences
 * Each spill is now 5E13 POT instead of 6.5E13
 * edep-sim singles files (nu and rock) only contain events that leave hits in sensitive detectors
 * edep-sim singles files contain sequential event IDs
