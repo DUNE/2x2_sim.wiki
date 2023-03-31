@@ -1,4 +1,4 @@
-# "MiniRun3"
+# MiniRun3
 
 ## Planned changes
 
@@ -49,3 +49,4 @@ Full 10 weeks up to larnd-sim? Depending on validation findings.
 * * truth
 * * fuzziness
 * Optimize beam window for rock GENIE
+* Verify GENIE / edep-sim reproducibility
