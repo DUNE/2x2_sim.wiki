@@ -4,6 +4,7 @@
 
 * **DONE** [Andrew] include truth information from Andrew
 * **WIP** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
+* * Convert "event-local" trackIDs to file-local IDs; add separate `local_trackID` to enable backtracking
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
 * **WIP** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
@@ -19,9 +20,9 @@
 * **WIP** [Matt] Larger files
 * * hadd step before spill building
 * [Matt] FHC
-* **DONE** (but see below) [Matt] edep-sim: Don't save events with empty SegmentDetectors
+* **DONE** [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s? Now treated like gammas and neutrons in `MarkTrajectories`
-* * **TODO** rebuild container and point scripts to it
+* * new container: `docker:mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2`
 * **DONE-ISH** [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
 * * `--seed` added; no longer always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
