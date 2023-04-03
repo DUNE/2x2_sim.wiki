@@ -7,7 +7,7 @@
 * * Convert "event-local" trackIDs to file-local IDs; add separate `local_trackID` to enable backtracking
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
-* **WIP** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
+* **DONE** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
 * **DONE** [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
 * * this was done because the rest of the simulation expects the event to start at t0=0 and then an event time is assigned separately at the end
 * [Matt]   ndlar_flow step
