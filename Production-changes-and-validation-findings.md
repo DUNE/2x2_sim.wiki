@@ -42,6 +42,7 @@
 * edep-sim spill ROOT files now contain "absolute" timing, with spills separated by 1.2s
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
+* Spill IDs now start from 0, not 1
 
 # MiniRun4
 
