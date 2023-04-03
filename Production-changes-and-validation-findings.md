@@ -7,22 +7,23 @@
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
 * **WIP** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
-* **ALMOST?** [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
+* **DONE** [Kevin]  [Yifan has a "bug" fix request for the true information edit in larnd-sim here https://github.com/DUNE/larnd-sim/blob/master/cli/simulate_pixels.py#L254-L256
 * * this was done because the rest of the simulation expects the event to start at t0=0 and then an event time is assigned separately at the end
 * [Matt]   ndlar_flow step
 * [Matt]   run validation automatically?
-* **DONE** (need to merge) [Yifan]  update the light configuration to what Module 1-3 used
+* **DONE** [Yifan]  update the light configuration to what Module 1-3 used
 * * Livio said in 2x2 all the LRS will be run with 62.5MHz, (16bit or 14bit to be confirmed) not 100MHz as currently configured by default in larnd-sim. The length of the readout window is undecided, but will be the same for all the modules. They intend to keep the readout window long so to capture delayed decay Michel or so, but the constraint would be data size. The longest limit for LRS readout window is 16.384 us.
 * * point install_larnd_sim.sh to version with new light config
-* **DONE** (need to merge, see below) [Yifan]  (check on) the new LUT
+* **DONE** [Yifan]  (check on) the new LUT
 * * point simulate_pixels.py to new LUT
 * **WIP** [Matt] Larger files
+* * hadd step before spill building
 * [Matt] FHC
 * **DONE** (but see below) [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s? Now treated like gammas and neutrons in `MarkTrajectories`
 * * **TODO** rebuild container and point scripts to it
-* [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
-* * Currently always does `SEED = int(time())`
+* **DONE-ISH** [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
+* * `--seed` added; no longer always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
 
 ## File format differences
