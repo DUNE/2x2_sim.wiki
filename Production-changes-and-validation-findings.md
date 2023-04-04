@@ -26,6 +26,7 @@
 * **DONE-ISH** [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
 * * `--seed` added; no longer always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
+* [Matt] Add `event_times` to h5 file
 
 ## File format differences
 * Each spill is now 5E13 POT instead of 6.5E13
