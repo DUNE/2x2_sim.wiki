@@ -17,8 +17,8 @@
 * * point install_larnd_sim.sh to version with new light config
 * **DONE** [Yifan]  (check on) the new LUT
 * * point simulate_pixels.py to new LUT
-* **WIP** [Matt] Larger files
-* * hadd step before spill building
+* **DONE** [Matt] Larger files
+* * run-hadd step before spill building
 * [Matt] FHC
 * **DONE** [Matt] edep-sim: Don't save events with empty SegmentDetectors
 * * pi0s? Now treated like gammas and neutrons in `MarkTrajectories`
