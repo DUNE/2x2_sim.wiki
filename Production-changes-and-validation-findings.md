@@ -4,7 +4,7 @@
 
 * **DONE** [Andrew] include truth information from Andrew
 * **WIP** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
-* * Convert "event-local" trackIDs to file-local IDs; add separate `local_trackID` to enable backtracking
+* * Convert "event-local" trackIDs to file-local IDs; add separate `event_local_trackID` to enable backtracking
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
 * **DONE** [Matt] Move spill period timing upstream to edep-sim spill ROOT files
