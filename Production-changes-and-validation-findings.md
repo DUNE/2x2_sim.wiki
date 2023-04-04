@@ -3,7 +3,7 @@
 ## Planned changes
 
 * **DONE** [Andrew] include truth information from Andrew
-* **WIP** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
+* **DONE** [Matt]   update event ID scheme as discussed in calibration channel -- flux file, nu or rock, random seed, event ID from edep-sim
 * * Convert "event-local" trackIDs to file-local IDs; add separate `event_local_trackID` to enable backtracking
 * * How to incorporate triggers / markers / spill IDs? (longer term question)
 * * Clarify: edep-sim "events" vs "built" events
@@ -26,7 +26,7 @@
 * **DONE-ISH** [Kevin] larnd-sim: Allow fixed random seed (for reproducibility)
 * * `--seed` added; no longer always does `SEED = int(time())`
 * * Verify that this actually makes larnd-sim reproducible
-* **WIP** [Matt] Add `event_times` to h5 file
+* **DONE** [Matt] Add `event_times` to h5 file
 * * Added as `t_vert` and `t_spill` in `vertices` dataset
 
 ## File format differences
