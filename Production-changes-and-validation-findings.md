@@ -74,4 +74,5 @@ Full 10 weeks up to larnd-sim? Depending on validation findings.
 * * Finer-grained charge-light association (better t0 in pileup situations)
 * [Alex?] Optimize beam window for rock GENIE
 * * Also investigate GENIE’s GeomVolSelectorRockBox?
+* [Yifan / Livio?] Global trigger
 * Verify GENIE / edep-sim reproducibility
