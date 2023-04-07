@@ -40,15 +40,25 @@
 * * Rewritten from the original GENIE event IDs so we don't have "gaps" from all of the (rock) events that leave no hits
 * * Pass-thru GENIE tree contains consistently rewritten EvtNum, equal # of entries to EDepSimEvents
 * RunId is now consecutive and unique (within the nu and rock chains), encodes flux file ID and random seed
-* * RunId 12345 exists for both the rock and nu chain; individual pre-hadd singles file uniquely ID'd by e.g. (12345, "rock")
+* * RunId 12345 exists for both the rock and nu chain; individual (pre-hadd) singles file uniquely ID'd by e.g. (12345, "rock")
 * edep-sim spill files no longer map 1-to-1 to (rock, nu) pairs of singles files
 * * Now we hadd singles files together before spill building. Previously: 10,240 spill files. Now: 1,024.
 * edep-sim spill files (in ROOT format) contain rewritten RunIds ("TaggedRunIds") to distinguish nu from rock
-* * TaggedRunId = RunId + (1E9 if rock else 0); still stored in the RunId field of 
+* * TaggedRunId = RunId + (1E9 if rock else 0); still stored in the RunId field of TG4Event
 * edep-sim spill ROOT files now contain "absolute" timing, with spills separated by 1.2s
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
+* Spill IDs are now globally unique
+* * SpillID = 1E3 * SpillFileID + SpillIndexWithinFile
+* * Roughly speaking, SpillFileID is, e.g., RunId / 10, assuming we hadd 10 singles files at a time before spillbuilding
+* * In other words, SpillFileID runs from 0 to NumberOfSpillFiles-1
+* * SpillIndexWithinFile runs from 0 to NumberOfSpillsInFile-1
+* In the HDF5 files, eventID is now called vertexID, to avoid confusion with the events from the (flow) event builder
+* The vertexID is 64 bits, and is calculated as 1E6 * TaggedRunId + EdepSimEventId
+* HDF5 trackIDs are renumbered (from the original edep-sim TrackIds) to be unique within each file
+* * Start from 0, increase monotonically within the file (and hence within each spill)
+* * All references (e.g. to parent track ID; from hit segments) updated accordingly
+* * Original edep-sim track ID stored as `local_trackID` 
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
-* Spill IDs now start from 0, not 1
 
 ### Proposed changes to eventID and trackID
 
