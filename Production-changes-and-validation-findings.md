@@ -28,6 +28,10 @@
 * * Verify that this actually makes larnd-sim reproducible
 * **DONE** [Matt] Add `event_times` to h5 file
 * * Added as `t_vert` and `t_spill` in `vertices` dataset
+* [Livio/Yifan] Update gains and thresholds for light system (based on Module 3 data)
+* * Verify that it fixes the issues that Angela found
+* [Matt] Rename `eventID` to `vertexID` in the HDF5 files
+* Rerun ndlar_flow on MiniRun3 as soon as improvements are implemented; don't wait for MiniRun4
 
 ## File format differences
 * Each spill is now 5E13 POT instead of 6.5E13
@@ -45,10 +49,6 @@
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
 * Spill IDs now start from 0, not 1
-* [Livio/Yifan] Update gains and thresholds for light system (based on Module 3 data)
-* * Verify that it fixes the issues that Angela found
-* [Matt] Rename `eventID` to `vertexID` in the HDF5 files
-* Rerun ndlar_flow on MiniRun3 as soon as improvements are implemented; don't wait for MiniRun4
 
 ### Proposed changes to eventID and trackID
 
