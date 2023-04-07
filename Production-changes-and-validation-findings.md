@@ -43,9 +43,8 @@
 * * RunId 12345 exists for both the rock and nu chain; individual pre-hadd singles file uniquely ID'd by e.g. (12345, "rock")
 * edep-sim spill files no longer map 1-to-1 to (rock, nu) pairs of singles files
 * * Now we hadd singles files together before spill building. Previously: 10,240 spill files. Now: 1,024.
-* edep-sim spill files (and everything downstream) contain rewritten event IDs that are globally unique (within the production)
-* * bit-shifted function of (isRock, fluxFileID, randomSeed, eventIDfromSinglesFile)
-* * note that each singles file is parameterized by (isRock, fluxFileID, randomSeed)
+* edep-sim spill files (in ROOT format) contain rewritten RunIds ("TaggedRunIds") to distinguish nu from rock
+* * TaggedRunId = RunId + (1E9 if rock else 0); still stored in the RunId field of 
 * edep-sim spill ROOT files now contain "absolute" timing, with spills separated by 1.2s
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
