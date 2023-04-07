@@ -39,9 +39,10 @@
 * edep-sim singles files contain sequential event IDs
 * * Rewritten from the original GENIE event IDs so we don't have "gaps" from all of the (rock) events that leave no hits
 * * Pass-thru GENIE tree contains consistently rewritten EvtNum, equal # of entries to EDepSimEvents
+* RunId is now consecutive and unique (within the nu and rock chains), encodes flux file ID and random seed
+* * RunId 12345 exists for both the rock and nu chain; individual pre-hadd singles file uniquely ID'd by e.g. (12345, "rock")
 * edep-sim spill files no longer map 1-to-1 to (rock, nu) pairs of singles files
-* * ~Now we chain together singles files when spill building. Previously: 10,240 spill files. Now: 1,024.~
-* * Now we hadd singles files together before spill building. RunID is unique for each singles file. Previously: 10,240 spill files. Now: 1,024.
+* * Now we hadd singles files together before spill building. Previously: 10,240 spill files. Now: 1,024.
 * edep-sim spill files (and everything downstream) contain rewritten event IDs that are globally unique (within the production)
 * * bit-shifted function of (isRock, fluxFileID, randomSeed, eventIDfromSinglesFile)
 * * note that each singles file is parameterized by (isRock, fluxFileID, randomSeed)
