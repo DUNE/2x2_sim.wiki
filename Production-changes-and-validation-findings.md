@@ -45,6 +45,10 @@
 * * Previously clock was reset to zero for each spill; 1.2s separation was applied in HDF5 converter
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
 * Spill IDs now start from 0, not 1
+* [Livio/Yifan] Update gains and thresholds for light system (based on Module 3 data)
+* * Verify that it fixes the issues that Angela found
+* [Matt] Rename `eventID` to `vertexID` in the HDF5 files
+* Rerun ndlar_flow on MiniRun3 as soon as improvements are implemented; don't wait for MiniRun4
 
 ### Proposed changes to eventID and trackID
 
@@ -71,8 +75,11 @@ So the proposal is as follows. Note that "global" here means "across all files i
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
 * ndlar_flow
-* * t0 / charge-light assoc
-* * truth
-* * fuzziness
-* Optimize beam window for rock GENIE
+* * “Fuzziness”: Merging of inductive hits
+* * * Prototype from Peter, port from module0_flow to ndlar_flow (Kevin)? Need to deal with neighboring channels.
+* * * Longer term: Induction modeling in reco, not hit merging
+* * [Andrew] Truth propagation
+* * Finer-grained charge-light association (better t0 in pileup situations)
+* [Alex?] Optimize beam window for rock GENIE
+* * Also investigate GENIE’s GeomVolSelectorRockBox?
 * Verify GENIE / edep-sim reproducibility
