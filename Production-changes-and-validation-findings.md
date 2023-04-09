@@ -59,6 +59,7 @@
 * * All references (e.g. to parent track ID; from hit segments) updated accordingly
 * * Original edep-sim track ID stored as `local_trackID` 
 * edep-sim HDF5 files and larnd-sim files now contain GENIE pass-thru
+* The larnd-sim `tracks` (i.e. hit segments) dataset now uses `z` as the beam coordinate, for consistency with the other truth datasets. To help identify whether a file follows this convention or the old (`z = drift`) convention, the attribute `zbeam` is set to `True` on the `tracks` dataset.
 
 See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributions/263713/attachments/165724/220260/2023_04_06_NDProto_ProdStatus.pdf) as well as this [brainstorming writeup](https://github.com/lbl-neutrino/2x2_sim/wiki/Thoughts-on--eventID-and-trackID).
 
