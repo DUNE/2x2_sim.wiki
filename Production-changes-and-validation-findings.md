@@ -76,5 +76,6 @@ Full 10 weeks up to larnd-sim? Depending on validation findings.
 * [Alex?] Optimize beam window for rock GENIE
 * * Also investigate GENIE’s GeomVolSelectorRockBox?
 * [Yifan / Livio?] Global trigger
+* [Yifan / Livio] Don't trigger on the light tail
 * Verify GENIE / edep-sim reproducibility
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
