@@ -28,8 +28,8 @@
 * * Verify that this actually makes larnd-sim reproducible
 * **DONE** [Matt] Add `event_times` to h5 file
 * * Added as `t_vert` and `t_spill` in `vertices` dataset
-* [Livio/Yifan] Update gains and thresholds for light system (based on Module 3 data)
-* * Verify that it fixes the issues that Angela found
+* **DONE** [Livio/Yifan] Update gains and thresholds for light system (based on Module 3 data)
+* * Verify that it fixes the issues that Angela found (TODO?)
 * [Matt] Rename `eventID` to `vertexID` in the HDF5 files
 * Rerun ndlar_flow on MiniRun3 as soon as improvements are implemented; don't wait for MiniRun4
 
