@@ -1,6 +1,6 @@
 ## MC Truth (aka GENIE)
 
-The MC truth is organized as two datasets: one for event summary information (the `genie_hdr`) and one for the particle stack (the `genie_stack`). This is a short explanation of the variables in each and their units (if applicable).
+The MC truth is organized as two datasets: one for event summary information (the `genie_hdr`) and one for the particle stack (the `genie_stack`). This is a short explanation of the variables in each and their units (if applicable). The MC truth datasets are introduced in this form starting with the HDF5 converted edep-sim files and are the same for `larndsim` and `ndflow` output (although might have a different top-level name).
 
 ### Event summary info (`genie_hdr`)
 
@@ -42,6 +42,8 @@ There is one entry per particle in the array. Match `eventID` to find all the pa
 
 ## edep-sim Truth
 
+The edep-sim truth information is organized as two datasets: one for the true particle trajectories and one for the true energy deposits/segments. These datasets are introduced in this form starting with the HDF5 converted edep-sim files and have the same structure for `larndsim` and `ndflow` output (although might have a different top-level name). Both datasets are a near one-to-one translation from the edep-sim ROOT data structures.
+
 ### `trajectories`
 
 These are the true particle trajectories (or paths) through the detector for all particles, both neutral and charged, excluding the incident neutrino. Each true particle may have multiple trajectories if the trajectory was split/broken by edep-sim with each having their own unique track ID.
@@ -63,9 +65,9 @@ These are the true particle trajectories (or paths) through the detector for all
 + `end_process`: physics process for the end of the trajectory as defined by GEANT4
 + `end_subprocess`: physics subprocess for the end of the trajectory as defined by GEANT4
 
-### `tracks`
+### `tracks` (or `segments`)
 
-These are the true energy deposits (or energy segments) for active parts of the detector from edep-sim. Each track/segment corresponds to some amount of energy deposited over some distance.
+These are the true energy deposits (or energy segments) for active parts of the detector from edep-sim. Each track/segment corresponds to some amount of energy deposited over some distance. Some variables are filled during the `larndsim` stage of processing.
 
 + `spillID`: the spill ID number (TODO: add more info)
 + `eventID`: the event ID number (TODO: add more info)
@@ -74,11 +76,15 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `x_start`: the x start position [cm]
 + `y_start`: the y start position [cm]
 + `z_start`: the z start position [cm]
-+ `t_start`: the start time [us]
++ `t0_start`: the start time [us]
 + `x_end`: the x end position [cm]
 + `y_end`: the y end position [cm]
 + `z_end`: the z end position [cm]
-+ `t_end`: the start time [us]
++ `t0_end`: the start time [us]
++ `x`: the x mid-point of the segment [cm] -> (x_start + x_end) / 2
++ `y`: the y mid-point of the segment [cm] -> (y_start + y_end) / 2
++ `z`: the z mid-point of the segment [cm] -> (z_start + z_end) / 2
++ `t0`: the time mid-point [us] -> (t0_start + t0_end) / 2
 + `pdgID`: PDG code of the particle that created this energy deposit
 + `dE`: the energy deposited in this segment [MeV]
 + `dx`: the length of this segment [cm]
@@ -88,5 +94,4 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `n_electrons`: (ADD INFO)
 + `n_photons`: (ADD INFO)
 + `pixel_plane`: (ADD INFO)
-+ `t0`/`t0_start`/`t0_end`: (ADD INFO)
-+ `x`/`y`/`z`/`t`: (ADD INFO)
++ `t`/`t_start`/`t_end`: (ADD INFO)
