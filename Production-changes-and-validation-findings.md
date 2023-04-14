@@ -67,6 +67,7 @@ See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributio
 
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
+* Cavern geometry
 * ndlar_flow
 * * “Fuzziness”: Merging of inductive hits
 * * * Prototype from Peter, port from module0_flow to ndlar_flow (Kevin)? Need to deal with neighboring channels.
