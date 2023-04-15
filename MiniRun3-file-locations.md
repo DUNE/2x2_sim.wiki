@@ -1,4 +1,6 @@
-Web links are provided here, but they can be converted to paths on the NERSC filesystem by replacing https://portal.nersc.gov/project/dune/data with `/global/cfs/cdirs/dune/www/data`
+Web links are provided here, but they can be converted to paths on the NERSC filesystem by replacing https://portal.nersc.gov/project/dune/data with `/global/cfs/cdirs/dune/www/data`. Files will be available at Fermilab soon, with locations to be listed here.
+
+Please see [this page](https://github.com/lbl-neutrino/2x2_sim/wiki/Production-changes-and-validation-findings#file-format-differences) for important differences from the MiniRun2 files.
 
 # RHC, default thresholds
 
@@ -6,10 +8,18 @@ Web links are provided here, but they can be converted to paths on the NERSC fil
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill/EDEPSIM_SPILLS/
 
-## edep-sim spill files, HDF5 format
+## edep-sim spill files, HDF5 format (2x2 + MINERvA)
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5.withMinerva/EDEPSIM_H5/
 
 ## larnd-sim files
 
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd/LARNDSIM/
+
 ## ndlar_flow files
 
-## Validation plots 
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow/FLOW/
+
+## Validation plots
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.plots/PLOTS/
