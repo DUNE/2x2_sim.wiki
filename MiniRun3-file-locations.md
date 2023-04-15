@@ -4,6 +4,8 @@ Web links are provided here, but they can be converted to paths on the NERSC fil
 
 ## edep-sim spill files, ROOT format (for MINERvA)
 
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill/
+
 ## edep-sim spill files, HDF5 format
 
 ## larnd-sim files
