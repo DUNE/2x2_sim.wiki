@@ -52,6 +52,7 @@
 * * Roughly speaking, SpillFileID is, e.g., RunId / 10, assuming we hadd 10 singles files at a time before spillbuilding
 * * In other words, SpillFileID runs from 0 to NumberOfSpillFiles-1
 * * SpillIndexWithinFile runs from 0 to NumberOfSpillsInFile-1
+* In the spill ROOT files, `event_spill_map` now uses `string(RunId) + " " + string(EventId)` as the key, instead of the previous `string(EventId)`
 * In the HDF5 files, eventID is now called vertexID, to avoid confusion with the events from the (flow) event builder
 * The vertexID is 64 bits, and is calculated as 1E6 * TaggedRunId + EdepSimEventId
 * HDF5 trackIDs are renumbered (from the original edep-sim TrackIds) to be unique within each file
