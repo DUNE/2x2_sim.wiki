@@ -64,20 +64,30 @@
 
 See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributions/263713/attachments/165724/220260/2023_04_06_NDProto_ProdStatus.pdf) as well as this [brainstorming writeup](https://github.com/lbl-neutrino/2x2_sim/wiki/Thoughts-on--eventID-and-trackID).
 
+# Reflowing (MiniRun3)
+
+* First round (~Apr 21)?
+* * Fuzzy hit merging (single pixel)
+* * Improved (edep-sim) truth backtracking (e.g. calib_prompt_hits)
+* * GENIE summary
+* Second round (~Apr 30)?
+* * Fuzzy hit merging (neighboring pixels)
+* * GENIE particle stack
+* Longer term?
+* * Associate light triggers to charge clusters
+
 # MiniRun4
 
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
 * Cavern geometry
-* ndlar_flow
-* * “Fuzziness”: Merging of inductive hits
-* * * Prototype from Peter, port from module0_flow to ndlar_flow (Kevin)? Need to deal with neighboring channels.
-* * * Longer term: Induction modeling in reco, not hit merging
-* * [Andrew] Truth propagation
-* * Finer-grained charge-light association (better t0 in pileup situations)
-* [Alex?] Optimize beam window for rock GENIE
-* * Also investigate GENIE’s GeomVolSelectorRockBox?
-* [Yifan / Livio?] Global trigger
-* [Yifan / Livio] Don't trigger on the light tail
-* Verify GENIE / edep-sim reproducibility
+* Cryostat geometry? Other geometry?
+* Global/beam trigger
+* Light sim improvements
+* * Don't trigger on tail of waveform
+* GENIE / edep-sim / larnd-sim reproducibility
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
+
+# Future runs?
+
+* Further optimize rock muons with `GeomVolSelectorRockBox`?
