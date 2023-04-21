@@ -73,7 +73,7 @@ See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributio
 * Second round (~Apr 30)?
 * * Fuzzy hit merging (neighboring pixels)
 * * GENIE particle stack
-* * Light reco
+* * Light reco (hits dataset)
 * Longer term?
 * * Associate light triggers to charge clusters
 
@@ -91,7 +91,6 @@ Full 10 weeks up to larnd-sim? Depending on validation findings.
 * Global/beam trigger
 * Light sim improvements
 * * Don't trigger on tail of waveform
-* Light reco in flow (hits dataset)
 * GENIE / edep-sim / larnd-sim reproducibility
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
 
