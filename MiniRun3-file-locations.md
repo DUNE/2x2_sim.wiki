@@ -26,6 +26,14 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v2/FLOW/
 
+Added GENIE summary in `mc_truth/interactions`. Fixed refs from `calib_prompt_hits` to `packets`
+
+## ndlar_flow files (v3)
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v3/FLOW/
+
+Added `calib_final_hits` with merged "fuzzy" hits. Refs to other datasets still a work in progress.
+
 ## Validation plots
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.plots/PLOTS/
