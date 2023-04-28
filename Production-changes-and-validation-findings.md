@@ -71,26 +71,32 @@ See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributio
 * * Improved (edep-sim) truth backtracking (e.g. calib_prompt_hits)
 * * GENIE summary
 * Second round (~Apr 30)?
-* * Fuzzy hit merging (neighboring pixels)
+* * Fixed refs from `calib_final_hits` to `calib_prompt_hits`
+* Longer term?
 * * GENIE particle stack
 * * Light reco (hits dataset)
-* Longer term?
+* * Fuzzy hit merging (neighboring pixels)
+* Longer longer term
 * * Associate light triggers to charge clusters
 
 # Variants of MiniRun3
 
-* Different thresholds
+* Different thresholds (single higher-threshold sample)
+* * Module-0 had low/high threshold runs -- use those numbers?
 
 # MiniRun4
 
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
-* Cavern geometry
+* **Cavern geometry**
 * Optimized beam window
 * Cryostat geometry? Other geometry?
 * Global/beam trigger
 * Light sim improvements
 * * Don't trigger on tail of waveform
+* * Add spillID to light_wvfm
+* * Check noise spectrum
+* * Add light/truth association
 * GENIE / edep-sim / larnd-sim reproducibility
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
 
