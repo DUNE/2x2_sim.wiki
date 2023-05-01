@@ -10,7 +10,7 @@ Please see [this page](https://github.com/lbl-neutrino/2x2_sim/wiki/Production-c
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill/EDEPSIM_SPILLS/
 
-Fermilab: /pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill`
 
 ## edep-sim spill files, HDF5 format (2x2 + MINERvA)
 
@@ -40,7 +40,7 @@ Added `calib_final_hits` with merged "fuzzy" hits. Refs to other datasets still 
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v3/FLOW/
 
-Fermilab: /pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v4
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v4`
 
 Fixed refs from `calib_prompt_hits` to `calib_final_hits`, and from `interactions` to `tracks` and `trajectories`. Removed unintended x <-> z swapping and y offset in MC truth coordinates; the MC truth is now identical to what larnd-sim sees.
 
