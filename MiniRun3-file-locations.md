@@ -20,6 +20,8 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd/LARNDSIM/
 
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd`
+
 ## ndlar_flow files (v1)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow/FLOW/
