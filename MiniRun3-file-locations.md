@@ -16,36 +16,58 @@ Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5.withMinerva/EDEPSIM_H5/
 
-## larnd-sim files
+## larnd-sim files v1
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd/LARNDSIM/
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd`
 
-## ndlar_flow files (v1)
+## larnd-sim files v2 ("MiniRun3C")
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd_v2/LARNDSIM/
+
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd_v2`
+
+Fixed bug where early packets would appear near the end of the file, alongside the post-timestamp-rollover packets. This was causing downstream confusion in the ndlar_flow event builder, leading e.g. to the wrong t0 (and therefore drift coordinates) for some events.
+
+## ndlar_flow files v1
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow/FLOW/
 
-## ndlar_flow files (v2)
+## ndlar_flow files v2
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v2/FLOW/
 
 Added GENIE summary in `mc_truth/interactions`. Fixed refs from `calib_prompt_hits` to `packets`
 
-## ndlar_flow files (v3)
+## ndlar_flow files v3
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v3/FLOW/
 
 Added `calib_final_hits` with merged "fuzzy" hits. Refs to other datasets still a work in progress.
 
-## ndlar_flow files (v4)
+## ndlar_flow files v4 ("MiniRun3B")
 
-https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v3/FLOW/
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v4/FLOW/
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v4`
 
 Fixed refs from `calib_prompt_hits` to `calib_final_hits`, and from `interactions` to `tracks` and `trajectories`. Removed unintended x <-> z swapping and y offset in MC truth coordinates; the MC truth is now identical to what larnd-sim sees.
 
-## Validation plots
+## ndlar_flow files v5 ("MiniRun3C")
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v5/FLOW/
+
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v5`
+
+Based on v2 larnd-sim files. Added GENIE particle stack.
+
+## Validation plots (first spin)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.plots/PLOTS/
+
+## Validation plots ("MiniRun3C")
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3C_1E19_RHC.plots/PLOTS/
+
+These PDFs should load much faster than the previous ones.
