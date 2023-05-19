@@ -108,6 +108,8 @@ The examples below are more-or-less copy-pasted from e.g. `run-edep-sim/tests/te
 TWOBYTWO_SIM=/path/to/your/clone/of/2x2_sim
 ```
 
+When all is said and done, you'll have a file with 200 spills.
+
 ### edep-sim
 
 #### "Fiducial" interactions
