@@ -3,7 +3,7 @@
 
 # Navigating a flow file
 * Find an example input file here: https://portal.nersc.gov/project/dune/data/2x2/simulation/tutorial_may2023_inputs/
-* https://github.com/DUNE/ndlar_flow/blob/feature_tutorial/docs/nd_proto_ana_workshop_May2023_sim_calib_tutorial.ipynb
+* https://github.com/DUNE/ndlar_flow/blob/feature_tutorial/docs/Workshop_Example.ipynb
 
 # Navigating a simulated data (larnd-sim) file
 * Light Simulation: 
