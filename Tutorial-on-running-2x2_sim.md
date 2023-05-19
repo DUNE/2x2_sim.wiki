@@ -102,7 +102,11 @@ Within each subdirectory, e.g., `run-edep-sim`, the output files will appear in 
 
 ## Running the chain
 
-The examples below are more-or-less copy-pasted from e.g. `run-edep-sim/tests/test_MiniRun3.nu.edep-sim.sh`.
+The examples below are more-or-less copy-pasted from e.g. `run-edep-sim/tests/test_MiniRun3.nu.edep-sim.sh`. If you're copy pasting from here, you'll want to first do
+
+```bash
+TWOBYTWO_SIM=/path/to/your/clone/of/2x2_sim
+```
 
 ### edep-sim
 
@@ -111,6 +115,8 @@ The examples below are more-or-less copy-pasted from e.g. `run-edep-sim/tests/te
 First we generate a set of 10 "nu" files:
 
 ```bash
+cd $TWOBYTWO_SIM/run-edep-sim
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_CHERRYPICK='0'
 export ARCUBE_DET_LOCATION='ProtoDUNE-ND'
@@ -136,6 +142,8 @@ wait
 Then we generate a set of 10 "rock" files:
 
 ```bash
+cd $TWOBYTWO_SIM/run-edep-sim
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_CHERRYPICK='0'
 export ARCUBE_DET_LOCATION='ProtoDUNE-ND-Rock'
@@ -160,6 +168,8 @@ wait
 Now we hadd together the "nu" files:
 
 ```bash
+cd $TWOBYTWO_SIM/run-hadd
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_HADD_FACTOR='10'
 export ARCUBE_IN_NAME='test_MiniRun3.nu'
@@ -172,6 +182,8 @@ export ARCUBE_INDEX='0'
 And likewise for the "rock" files:
 
 ```bash
+cd $TWOBYTWO_SIM/run-hadd
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_HADD_FACTOR='10'
 export ARCUBE_IN_NAME='test_MiniRun3.rock'
@@ -184,6 +196,8 @@ export ARCUBE_INDEX='0'
 ### Spill building
 
 ```bash
+cd $TWOBYTWO_SIM/run-spill-build
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_NU_NAME='test_MiniRun3.nu.hadd'
 export ARCUBE_NU_POT='1E16'
@@ -198,6 +212,8 @@ export ARCUBE_INDEX='0'
 ### HDF5 conversion
 
 ```bash
+cd $TWOBYTWO_SIM/run-convert2h5
+
 export ARCUBE_CONTAINER='mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2'
 export ARCUBE_SPILL_NAME='test_MiniRun3.spill'
 export ARCUBE_OUT_NAME='test_MiniRun3.convert2h5'
@@ -215,6 +231,8 @@ This step requires a GPU, ideally all to itself, to ensure that enough GPU memor
 which will give you 20 minutes on a GPU node, which has four A100 GPUs. Whether on a login or compute node, you can run:
 
 ```bash
+cd $TWOBYTWO_SIM/run-larnd-sim
+
 export ARCUBE_CONVERT2H5_NAME='test_MiniRun3.convert2h5'
 export ARCUBE_OUT_NAME='test_MiniRun3.larnd'
 export ARCUBE_INDEX='0'
@@ -225,6 +243,8 @@ export ARCUBE_INDEX='0'
 ### ndlar_flow
 
 ```bash
+cd $TWOBYTWO_SIM/run-ndlar-flow
+
 export ARCUBE_IN_NAME='test_MiniRun3.larnd'
 export ARCUBE_OUT_NAME='test_MiniRun3.flow'
 export ARCUBE_INDEX='0'
@@ -235,6 +255,8 @@ export ARCUBE_INDEX='0'
 ### validation plots
 
 ```bash
+cd $TWOBYTWO_SIM/validation
+
 export ARCUBE_EDEP_NAME='test_MiniRun3.convert2h5'
 export ARCUBE_LARND_NAME='test_MiniRun3.larnd'
 export ARCUBE_FLOW_NAME='test_MiniRun3.flow'
