@@ -2,7 +2,7 @@
 
 ## Goals and non-goals
 
-This tutorial is intended to provide a high-level understanding of how the 2x2 simulation chain works, how to run it interactively (at NERSC), and how you can modify it, if desired. The larnd-sim detector simulation makes use of GPUs, and NERSC is, for us, an especially convenient and abundant source of GPU resources, so that's where we've been running the chain. We are happy to provide support for anyone who wants to run the chain elsewhere, but that's not on the agenda for this session. Nor is this session intended to provide details on the underlying simulation packages. Nor is it intended to describe how we've been running larger-scale productions at NERSC. If you're interested in our lightweight infrastructure for production bookkeeping, please see the `fireworks4dune` repository.
+This tutorial is intended to provide a high-level understanding of how the 2x2 simulation chain works, how to run it interactively (at NERSC), and how you can modify it, if desired. The larnd-sim detector simulation makes use of GPUs, and NERSC is, for us, an especially convenient and abundant source of GPU resources, so that's where we've been running the chain. We are happy to provide support for anyone who wants to run the chain elsewhere, but that's not on the agenda for this session. Nor is this session intended to provide details on the underlying simulation packages. Nor is it intended to describe how we've been running larger-scale productions at NERSC.
 
 ## Overview of the chain
 
