@@ -6,7 +6,7 @@ This tutorial is intended to provide a high-level understanding of how the 2x2 s
 
 ## Overview of the chain
 
-(insert flowchart here)
+![image](https://github.com/DUNE/2x2_sim/assets/5265433/15614044-71d5-4399-a0f0-efd463c62d1c)
 
 The chain is based on a small set of separate, decoupled packages that "communicate" only via the files that they produce. These packages are:
 
