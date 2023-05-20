@@ -62,6 +62,14 @@ Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/
 
 Based on v2 larnd-sim files. Added GENIE particle stack.
 
+## ndlar_flow files v6 ("MiniRun3D")
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v6/FLOW/
+
+Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v6`
+
+Fixed refs between `calib_final_hits` and `calib_prompt_hits`. Changed position and energy units in these datasets to cm (from mm) and MeV (from GeV), to be consistent with the units in the rest of the files.
+
 ## Validation plots (first spin)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.plots/PLOTS/
@@ -71,3 +79,7 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3C_1E19_RHC.plots/PLOTS/
 
 These PDFs should load much faster than the previous ones.
+
+## Validation plots ("MiniRun3D")
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3D_1E19_RHC.plots/PLOTS/
