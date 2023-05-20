@@ -68,7 +68,7 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.flow_v6`
 
-Fixed refs between `calib_final_hits` and `calib_prompt_hits`. Changed position and energy units in these datasets to cm (from mm) and MeV (from GeV), to be consistent with the units in the rest of the files.
+Fixed refs between `calib_final_hits` and `calib_prompt_hits`. Changed position and energy units in these datasets to cm (from mm) and MeV (from GeV), to be consistent with the units in the truth datasets etc.
 
 ## Validation plots (first spin)
 
