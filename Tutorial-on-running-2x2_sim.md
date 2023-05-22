@@ -50,15 +50,15 @@ If you want to run the chain elsewhere, make sure that GPUs are available. The W
 
 ## The container
 
-This chain relies on a container to provide the "non-Python" dependencies for the steps prior to larnd-sim: ROOT, GENIE, Geant, edep-sim, etc. The container is built using Apptainer (formerly known as Singularity). The resulting .sif file can be used for running on a non-NERSC system. For running at NERSC, we use singularity2docker to convert the .sif to a Docker image, which then gets uploaded to Dockerhub and imported into Shifter.
+This chain relies on a container to provide the "non-Python" dependencies for the steps prior to larnd-sim: ROOT, GENIE, Geant, edep-sim, etc. The container is built using Apptainer (formerly known as Singularity). The resulting .sif file can be used for running on a non-NERSC system. For running at NERSC, we use singularity2docker to convert the .sif to a Docker image, which then gets uploaded to Dockerhub ([here](https://hub.docker.com/layers/mjkramer/sim2x2/genie_edep.LFG_testing.20230228.v2/images/sha256-c012fe367b90079fc55196e736f1db8a7c8b598de1c7c2efee18a01359aaf968?context=explore)) and imported into Shifter.
 
 The important point here is that the Shifter image is already imported and available to all users on Perlmutter, so there's nothing you need to do. If you'd like to enter the container interactively, do:
 
 ```bash
-shifter --image=mjkramer:blahblahblah -- /bin/bash --entrypoint /environment
+shifter --image=mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2 -- /bin/bash --entrypoint /environment
 ```
 
-If you need to rebuild or modify the container, see the 2x2Containers repo.
+If you need to rebuild or modify the container, see the [2x2Containers](https://github.com/lbl-neutrino/2x2Containers) repo.
 
 ## Getting the code
 
@@ -273,6 +273,10 @@ export ARCUBE_INDEX='0'
 ### Geometry merging repository
 
 For the overlaying of the MINERvA and 2x2 geometries, see https://github.com/lbl-neutrino/GeoMergeFor2x2
+
+### Container definitions
+
+https://github.com/lbl-neutrino/2x2Containers
 
 ### Generating GENIE splines
 
