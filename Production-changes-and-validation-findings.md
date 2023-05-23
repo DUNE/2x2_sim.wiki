@@ -86,6 +86,7 @@ See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributio
 
 # MiniRun4
 
+### Simulation improvements
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
 * **Cavern geometry**
@@ -101,6 +102,21 @@ Full 10 weeks up to larnd-sim? Depending on validation findings.
 * The activity 50 ms after a spill?
 * GENIE / edep-sim / larnd-sim reproducibility
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
+
+### Possible variable name/structure improvements
+Thoughts on variable naming/structure for the output files to improve clarity. Planned to be implemented in MiniRun4 as this will be a large breaking change for analyzers and will need a coordinated pull request across repositories.
+
++ Keep any backward compatibility (e.g. through configurable dataset names)?
++ Condensing reaction flags to single reaction enum/number
+  - Still keep flags?
+  - How to enumerate the reactions (e.g. how fine grained)?
++ Rename `tracks` dataset to `segments` (landsim/ndflow output)
++ Rename `trackID` to `trajID` (all output files)
++ Standarize ID variables to be `varID` (all output files)
++ Rename `genie_hdr` to `mc_inter` or `mc_interactions` or `mc_hdr` or something (convert/larndsim output)
++ Rename `genie_stack` to `mc_stack` (convert/larndsim output)
++ Remove `charge/packets` from ndflow output
++ Remove `charge/raw_events` from ndflow output
 
 # Future runs?
 
