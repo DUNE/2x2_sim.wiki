@@ -1,3 +1,4 @@
+[Tutorial video](https://indico.fnal.gov/event/59495/sessions/22347/attachments/167230/223086/video1469495236.mp4)
 # How to run (preliminaries)
 * https://github.com/DUNE/2x2_sim/wiki/Tutorial-on-running-2x2_sim
 
