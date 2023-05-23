@@ -10,5 +10,3 @@
 * Light Simulation: 
   >https://github.com/DUNE/larnd-sim/blob/4ef7c7e86f0a0e1ceaa152bf13dc09bb0a8e98f0/examples/2x2%20Light%20larndsim%20Tutorial-2.ipynb
 
-# Recording of the tutorial is available on the workshop indico page
- >https://indico.fnal.gov/event/59495/sessions/22347/attachments/167230/223086/video1469495236.mp4
