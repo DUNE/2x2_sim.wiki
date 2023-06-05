@@ -12,17 +12,17 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill`
 
-## edep-sim spill files, 2x2 + MINERvA, HDF5 format
+## edep-sim spill files, 2x2 + MINERvA, HDF5 format (for beam window studies)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5.withMinerva/EDEPSIM_H5/
 
-## larnd-sim files v1
+## larnd-sim files v1 ("MiniRun3B")
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd/LARNDSIM/
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd`
 
-## larnd-sim files v2 ("MiniRun3C")
+## larnd-sim files v2 ("MiniRun3C,D")
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd_v2/LARNDSIM/
 
