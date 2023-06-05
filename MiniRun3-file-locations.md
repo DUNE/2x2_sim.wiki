@@ -6,13 +6,13 @@ Please see [this page](https://github.com/lbl-neutrino/2x2_sim/wiki/Production-c
 
 # RHC, default thresholds
 
-## edep-sim spill files, ROOT format (for MINERvA)
+## edep-sim spill files, 2x2 + MINERvA, ROOT format (for use by MINERvA software)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill/EDEPSIM_SPILLS/
 
 Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill`
 
-## edep-sim spill files, HDF5 format (2x2 + MINERvA)
+## edep-sim spill files, 2x2 + MINERvA, HDF5 format
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5.withMinerva/EDEPSIM_H5/
 
