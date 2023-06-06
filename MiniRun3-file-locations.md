@@ -16,6 +16,12 @@ Fermilab: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC/
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5.withMinerva/EDEPSIM_H5/
 
+## edep-sim spill files, 2x2-only, HDF5 format, "v3"
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.convert2h5_v3/EDEPSIM_H5/
+
+Timing precision bug fixed
+
 ## larnd-sim files v1 ("MiniRun3B")
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.larnd/LARNDSIM/
