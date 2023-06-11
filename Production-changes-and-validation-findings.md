@@ -89,18 +89,43 @@ See also p7-10 of [these slides](https://indico.fnal.gov/event/59212/contributio
 ### Simulation improvements
 Full 10 weeks up to larnd-sim? Depending on validation findings.
 
-* **Cavern geometry**
-* Optimized beam window
-* Cryostat geometry? Other geometry?
-* Global/beam trigger
-* Light sim improvements
-* * Don't trigger on tail of waveform
-* * Add spillID to light_wvfm
-* * Check noise spectrum
-* * Add light/truth association
-* Timestamp vs packet index? Rollover?
-* The activity 50 ms after a spill?
+**Checkpoints** :
+* GENIE:
+* * Change to DUNE base model 3.4
+* Geometry in edep-sim: 
+* * New cavern geometry for rock simulation
+* * Optimized beam window
+* larnd-sim: 
+* * Global beam trigger
+* * Robust truth backtracking
+* * Map the light readout to physical channels
+* * Revisit larpix rollover logic 
+* ndlar-flow: 
+* * Event building with external trigger logic 
+* * Light product 
+* Unify variable naming style
+* Check the neutrino event rate per spill in 2x2
+
+**Good to have** :
+* Geometry in edep-sim: 
+* * Complete geometry
+* larnd-sim: 
+* * Improved light noise modeling
+* * Realistic beam trigger
+* * Enable different configurations for different modules
+* * Revisit light truth backtracking
+* * Fix the missing hits for segments
+* ndlar-flow: 
+* * Drop the redundant datasets in flow
+* * Build more direct references
+* * * Prompt and final hits -> segments with fraction
+* * Light reconstruction
+* * Reco (light/charge hits) to true (events)
 * GENIE / edep-sim / larnd-sim reproducibility
+
+
+* The activity 50 ms after a spill?
+
 * MAYBE expand the TG4Event EventId to 64 bits, giving us consistency with the HDF5 "eventID", and freeing up the RunId for other purposes. Noe has suggested that it shouldn't be too much trouble to adapt the MINERvA chain.
 
 ### Possible variable name/structure improvements
