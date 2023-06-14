@@ -107,7 +107,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
             y              f8, pixel y location [mm]
             z              f8, pixel z location [mm]
             t_drift        f8, drift time [ticks???] (uses u8 in doc string)
-            ts_pps         u8, PPS packet timestamp [ns] (uses f8 in doc string)
+            ts_pps         u8, PPS packet timestamp [ticks] (uses f8 in doc string)
             Q              f8, hit charge [ke-]
             E              f8, hit energy [MeV]
 
