@@ -10,10 +10,10 @@ File 00205 may be truncated; larnd-sim ran out of memory at some point.
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MicroRun3.1_1E18_FHC/MicroRun3.1_1E18_FHC.larnd/LARNDSIM/
 
-Fermilab (IN PROGRESS): `/pnfs/dune/tape_backed/users/mkramer/prod/MicroRun3.1/MicroRun3.1_1E18_FHC/MicroRun3.1_1E18_FHC.larnd`
+Fermilab (IN PROGRESS): `/pnfs/dune/tape_backed/users/mkramer/prod/MicroRun3.1/MicroRun3.1_1E18_FHC.larnd`
 
 ## ndlar-flow files
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MicroRun3.1_1E18_FHC/MicroRun3.1_1E18_FHC.flow/FLOW/
 
-Fermilab (IN PROGRESS): `/pnfs/dune/tape_backed/users/mkramer/prod/MicroRun3.1/MicroRun3.1_1E18_FHC/MicroRun3.1_1E18_FHC.flow`
+Fermilab (IN PROGRESS): `/pnfs/dune/tape_backed/users/mkramer/prod/MicroRun3.1/MicroRun3.1_1E18_FHC.flow`
