@@ -1,15 +1,24 @@
-## MC Truth (aka GENIE)
+## MC Truth
 
-The MC truth is organized as two datasets: one for event summary information (the `genie_hdr`) and one for the particle stack (the `genie_stack`). This is a short explanation of the variables in each and their units (if applicable). The MC truth datasets are introduced in this form starting with the HDF5 converted edep-sim files and are the same for `larndsim` and `ndflow` output (although might have a different top-level name).
+The MC truth is organized as two datasets: one for event summary information (the `mc_hdr`) and one for the particle stack (the `mc_stack`). This is a short explanation of the variables in each and their units (if applicable). The MC truth datasets are introduced in this form starting with the HDF5 converted edep-sim files and are the same for `larndsim` and `ndflow` output (although might have a different top-level name). Currently the MC simulation only uses GENIE as the event generator.
 
-### Event summary info (`genie_hdr`)
+### Event summary info (`mc_hdr`)
 
 There is one entry per GENIE interaction in the array.
 
-+ `eventID`: unique ID for an interesting window of time; for beam events this corresponds to a spill (in older files this is called `spillID`)
-+ `vertexID`: the vertex ID number, corresponds to an individual generator interaction
++ `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
++ `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
 + `vertex`: the position of the interaction vertex (x,y,z,t) in [cm]
 + `target`: the Z value of the struck nucleus
++ `reaction`: an integer enumeration for the different GENIE reactions. Positive int for neutrino, negative int for anti-neutrino events. Some numbers reserved for future use.
+```
+0: Unknown / unspecified
+1: CC QES | 11: NC QES
+2: CC MEC | 12: NC MEC
+3: CC RES | 13: NC RES
+4: CC DIS | 14: NC DIS
+5: CC COH | 15: NC COH
+```
 + `isCC`: True if charged-current event, False if neutral-current event
 + `isXYZ`: boolean flags for identifying interaction types, which come from the GENIE reaction string, and are mutually exclusive; currently supported types:
     * `isQES`: quasi-elastic
@@ -30,13 +39,13 @@ There is one entry per GENIE interaction in the array.
 + `x`: bjorken x, defined as Q^2 / (2 * nucleon_mass * q0) where the nucleon mass is simply the proton mass
 + `y`: inelasticity y, defined as 1 - (Elep / Enu)
 
-### Particle stack (`genie_stack`)
+### Particle stack (`mc_stack`)
 
-There is one entry per particle in the array. Match `eventID` to find all the particles for a given interaction across different array entries. Currently only contains the initial and final state particles for the interaction.
+There is one entry per particle in the array. Match `event_id` to find all the particles for a given interaction across different array entries. Currently only contains the initial and final state particles for the interaction.
 
-+ `eventID`: unique ID for an interesting window of time; for beam events this corresponds to a spill (in older files this is called `spillID`)
-+ `vertexID`: the vertex ID number, corresponds to an individual generator interaction
-+ `trackID`: the edep-sim trajectory ID that corresponds to this MC particle; otherwise -999 if no matching trajectory
++ `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
++ `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
++ `traj_id`: the edep-sim trajectory ID that corresponds to this MC particle; otherwise -999 if no matching trajectory
 + `part_4mom`: the particle 4-momentum vector (px, py, pz, E) in [MeV]
 + `part_pdg`: the particle PDG code
 + `part_status`: 0 if initial state particle, 1 if final state particle (as defined by GENIE)
@@ -49,11 +58,11 @@ The edep-sim truth information is organized as two datasets: one for the true pa
 
 These are the true particle trajectories (or paths) through the detector for all particles, both neutral and charged, excluding the incident neutrino. Each true particle may have multiple trajectories if the trajectory was split/broken by edep-sim with each having their own unique track ID.
 
-+ `eventID`: unique ID for an interesting window of time; for beam events this corresponds to a spill (in older files this is called `spillID`)
-+ `vertexID`: the vertex ID number, corresponds to an individual generator interaction
-+ `trackID`: the monotonic track ID, guaranteed to be unique within a file
-+ `local_trackID`: the original edep-sim track ID, may not be unique
-+ `parentID`: the track ID of the parent track, if trajectory is a primary particle the ID is -1
++ `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
++ `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
++ `traj_id`: the monotonic trajectory (track) ID, guaranteed to be unique within a file
++ `local_traj_id`: the original edep-sim trajectory (track) ID, may not be unique
++ `parent_id`: the trajectory (track) ID of the parent trajectory, if the trajectory is a primary particle the ID is -1
 + `E_start`: the total energy in [MeV] at the start of the trajectory
 + `pxyz_start`: the momentum 3-vector (px, py, pz) in [MeV] at the start of the trajectory
 + `xyz_start`: the start position 3-vector (x, y, z) in [cm] of the trajectory (specifically the position of the first trajectory point)
@@ -62,20 +71,20 @@ These are the true particle trajectories (or paths) through the detector for all
 + `pxyz_end`: the momentum 3-vector (px, py, pz) in [MeV] at the end of the trajectory
 + `xyz_end`: the end position 3-vector (x, y, z) in [cm] of the trajectory (specifically the position of the last trajectory point)
 + `t_end`: the end time of the trajectory in [us]
-+ `pdgId`: the PDG code of the particle
++ `pdg_id`: the PDG code of the particle
 + `start_process`: physics process for the start of the trajectory as defined by GEANT4
 + `start_subprocess`: physics subprocess for the start of the trajectory as defined by GEANT4
 + `end_process`: physics process for the end of the trajectory as defined by GEANT4
 + `end_subprocess`: physics subprocess for the end of the trajectory as defined by GEANT4
 
-### `tracks` (or `segments`)
+### `segments` (previously `tracks`)
 
-These are the true energy deposits (or energy segments) for active parts of the detector from edep-sim. Each track/segment corresponds to some amount of energy deposited over some distance. Some variables are filled during the `larndsim` stage of processing.
+These are the true energy deposits (or energy segments) for active parts of the detector from edep-sim. Each segment corresponds to some amount of energy deposited over some distance. Some variables are filled during the `larndsim` stage of processing.
 
-+ `eventID`: unique ID for an interesting window of time; for beam events this corresponds to a spill (in older files this is called `spillID`)
-+ `vertexID`: the vertex ID number, corresponds to an individual generator interaction
-+ `segment_id`: the segment ID number (TODO: add more info)
-+ `trackID`: the track ID of the edep-sim trajectory that created this energy deposit
++ `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
++ `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
++ `segment_id`: the segment ID number
++ `traj_id`: the trajectory (track) ID of the edep-sim trajectory that created this energy deposit
 + `x_start`: the x start position [cm]
 + `y_start`: the y start position [cm]
 + `z_start`: the z start position [cm]
@@ -88,7 +97,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `y`: the y mid-point of the segment [cm] -> (y_start + y_end) / 2
 + `z`: the z mid-point of the segment [cm] -> (z_start + z_end) / 2
 + `t0`: the time mid-point [us] -> (t0_start + t0_end) / 2
-+ `pdgID`: PDG code of the particle that created this energy deposit
++ `pdg_id`: PDG code of the particle that created this energy deposit
 + `dE`: the energy deposited in this segment [MeV]
 + `dx`: the length of this segment [cm]
 + `dEdx`: the calculated energy per length [MeV/cm]
@@ -152,3 +161,12 @@ For packet info, right now redirect to: https://larpix-control.readthedocs.io/en
             ts          f8,     PPS timestamp to be used for T0 [crs ticks]
             ts_err      f8,     estimated error on T0 [crs ticks]
             type        u1,     type indicator for T0 algorithm used, see attr. ``type_lookup`` for value definitions
+
+## Patch Notes
+
+### Changes for MiniRun4
++ Change `tracks` dataset to `segments` (larndsim/flow output)
++ Change `genie_hdr` and `genie_stack` to `mc_hdr` and `mc_stack` (all output)
++ Standardize ID variables to be snake_case (`varID` to `var_id`) (all output)
++ Change `trackID` to `traj_id` to improve clarity (all output)
++ Add `reaction` code for identifying MC interaction types (all output)
