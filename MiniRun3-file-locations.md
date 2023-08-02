@@ -6,6 +6,15 @@ Please see [this page](https://github.com/lbl-neutrino/2x2_sim/wiki/Production-c
 
 # RHC, default thresholds
 
+## GENIE files
+
+- https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.nu/GENIE/
+- https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.rock/GENIE/
+
+Fermilab:
+- `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC.nu/GENIE`
+- `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun3/MiniRun3_1E19_RHC.rock/GENIE`
+
 ## edep-sim spill files, 2x2 + MINERvA, ROOT format (for use by MINERvA software)
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun3_1E19_RHC/MiniRun3_1E19_RHC.spill/EDEPSIM_SPILLS/
