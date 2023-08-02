@@ -20,7 +20,7 @@ Web: https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniR
 
 ## ndlar_flow files
 
-FNAL (**IN TRANSIT**): `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun4/MiniRun4_1E19_RHC/MiniRun4_1E19_RHC.flow/FLOW`
+FNAL: `/pnfs/dune/tape_backed/users/mkramer/prod/MiniRun4/MiniRun4_1E19_RHC/MiniRun4_1E19_RHC.flow/FLOW`
 
 NERSC: `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4_1E19_RHC/MiniRun4_1E19_RHC.flow/FLOW`
 
