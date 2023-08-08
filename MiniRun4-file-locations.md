@@ -1,9 +1,11 @@
 # MiniRun4_1E19_RHC
 
 Reverse horn current, ~1E19 total protons on target, 5E13 POT per spill, 1024 files, ~200 spills/file, ~200,000 total spills
-diff
--test
 
+Note:
+* Change in geometry: the center of the 2x2 LArTPC is at (0, -268, 1300) cm instead of (0, 42, 0) cm in MiniRun3
+* Variable name changes: See "File data definitions - Patch Notes" (https://github.com/DUNE/2x2_sim/wiki/File-data-definitions#mc-truth)
+* General simulation improvements: https://github.com/DUNE/2x2_sim/wiki/Production-changes-and-validation-findings#minirun4
 
 ## edep-sim spill files, 2x2 + MINERvA, ROOT format (for use by MINERvA software)
 
