@@ -68,7 +68,7 @@ git clone https://github.com/DUNE/2x2_sim.git
 
 ## One-time setup
 
-The following needs to be run just once, in a fresh clone of the repo. It's reponsible for setting up necessary Python virtual environments, etc. Run it from the top level of the `2x2_sim` directory:
+The following needs to be run just once, in a fresh clone of the repo, from the host OS (e.g. a fresh login), not the container. It's responsible for setting up necessary Python virtual environments, etc. Run it from the top level of the `2x2_sim` directory:
 
 ```bash
 admin/install_everything.sh
