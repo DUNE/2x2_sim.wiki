@@ -141,31 +141,31 @@ These are the true energy deposits (or energy segments) for active parts of the 
 
 ### `/charge/calib_prompt_hits`
 
-            x              f8, pixel x location [mm]
-            y              f8, pixel y location [mm]
-            z              f8, pixel z location [mm]
-            t_drift        f8, drift time [ticks???] (uses u8 in doc string)
-            ts_pps         u8, PPS packet timestamp [ticks] (uses f8 in doc string)
-            Q              f8, hit charge [ke-]
-            E              f8, hit energy [MeV]
++ `x` :             f8, pixel x location [mm]
++ `y` :             f8, pixel y location [mm]
++ `z` :             f8, pixel z location [mm]
++ `t_drift` :       f8, drift time [ticks???] (uses u8 in doc string)
++ `ts_pps` :        u8, PPS packet timestamp [ticks] (uses f8 in doc string)
++ `Q` :             f8, hit charge [ke-]
++ `E` :             f8, hit energy [MeV]
 
 ### `/charge/events`
 
-            id              u8, unique identifier per event
-            nhit            u4, number of hits in event
-            ADC             f8, total charge in event [mV] (labelled q in doc string)
-            ts_start        f8, first external trigger or hit corrected PPS timestamp [ticks]
-            ts_end          f8, last external trigger of hit corrected PPS timestamp [ticks]
-            n_ext_trigs     u4, number of external triggers in event
-            unix_ts         u8, unix timestamp of event [s since epoch]
++ `id` :             u8, unique identifier per event
++ `nhit` :           u4, number of hits in event
++ `ADC` :            f8, total charge in event [mV] (labelled q in doc string)
++ `ts_start` :       f8, first external trigger or hit corrected PPS timestamp [ticks]
++ `ts_end` :         f8, last external trigger of hit corrected PPS timestamp [ticks]
++ `n_ext_trigs` :    u4, number of external triggers in event
++ `unix_ts` :        u8, unix timestamp of event [s since epoch]
 
 ### `/charge/ext_trigs`
 
-            id          u8, unique identifier per event
-            ts          f8, corrected PPS timestamp [ticks]
-            ts_raw      u8, PPS timestamp [ticks]
-            type        i2, trigger type from PACMAN
-            iogroup     u1, PACMAN id
++ `id` :         u8, unique identifier per event
++ `ts` :         f8, corrected PPS timestamp [ticks]
++ `ts_raw` :     u8, PPS timestamp [ticks]
++ `type` :       i2, trigger type from PACMAN
++ `iogroup` :    u1, PACMAN id
 
 ### `/charge/packets`
 
@@ -173,23 +173,23 @@ For packet info, right now redirect to: https://larpix-control.readthedocs.io/en
 
 ### `/charge/raw_events`
 
-            id          u8, unique event identifier
-            unix_ts     u8, unix timestamp of event [s since epoch]
++ `id` :         u8, unique event identifier
++ `unix_ts` :    u8, unix timestamp of event [s since epoch]
 
 ### `/charge/raw_hits`
 
-            x_pix          f8, pixel x location [mm]
-            y_pix          f8, pixel y location [mm]
-            z_pix          f8, pixel z location [mm]
-            ts_pps         u8, PPS packet timestamp [ticks]
-            ADC            u1, hit charge [ADC]
++ `x_pix` :         f8, pixel x location [mm]
++ `y_pix` :         f8, pixel y location [mm]
++ `z_pix` :         f8, pixel z location [mm]
++ `ts_pps` :        u8, PPS packet timestamp [ticks]
++ `ADC` :           u1, hit charge [ADC]
 
 ### `/combined/t0`
 
-            id          u4,     unique identifier
-            ts          f8,     PPS timestamp to be used for T0 [crs ticks]
-            ts_err      f8,     estimated error on T0 [crs ticks]
-            type        u1,     type indicator for T0 algorithm used, see attr. ``type_lookup`` for value definitions
++ `id` :         u4,     unique identifier
++ `ts` :         f8,     PPS timestamp to be used for T0 [crs ticks]
++ `ts_err` :     f8,     estimated error on T0 [crs ticks]
++ `type` :       u1,     type indicator for T0 algorithm used, see attr. ``type_lookup`` for value definitions
 
 ## Patch Notes
 
