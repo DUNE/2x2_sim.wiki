@@ -108,7 +108,36 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `pixel_plane`: (ADD INFO)
 + `t`/`t_start`/`t_end`: (ADD INFO)
 
-## ND-Flow output
+## ndlar-flow output
+
+### `/light/events`
+
++ `id` : u8, unique identifier per event
++ `event` : i4, event number from source ROOT file
++ `sn` : i4(n_adc), serial number of ADC
++ `utime_ms` : u8(n_adc), unix time since epoch [ms]
++ `tai_ns` : u8(n_adc), WR ns timestamp [ns]
++ `wvfm_valid` : u1(n_adc, n_ch_adc), boolean indicator if channel is present in event
+
+### `/light/wvfm`
++ `sample` : i2(n_adc, n_channels, n_samples), sample 14-bit ADC value
+
+### `/light/sipm_hits` and `/light/sum_hits`
++ `id` : u4, unique identifier
++ `tpc` : u1, tpc (adc) index for sum_hits (sipm_hits)
++ `det` : u1, detector (channel) index for sum_hits (sipm_hits)
++ `sample_idx` : u2, sample index of peak within waveform
++ `ns` : f8, WR timestamp of waveform [ns]
++ `busy_ns` : f8, timestamp of peak relative to trigger [ns]
++ `samples` : f4(2*near+1,), sample value around peak
++ `sum` : f4, sum of sample values (out to +/- near_samples)
++ `max` : f4, peak value
++ `sum_spline` : f4, integral of spline around peak (out to +/- near_samples)
++ `max_spline` : f4, maximum of spline around peak
++ `ns_spline` : f4, offset from center sample for maximum of spline [ns]
++ `rising_spline` : f4, projection of spline to rising edge zero-crossing (offset from center sample) [ns]
++ `rising_err_spline` : f4, an estimate of the error on the rising edge zero-crossing [ns]
++ `fwhm_spline` : f4, spline FWHM [ns]
 
 ### `/charge/calib_prompt_hits`
 
