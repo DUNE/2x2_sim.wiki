@@ -50,7 +50,7 @@ If you want to run the chain elsewhere, make sure that GPUs are available. The W
 
 ## The container
 
-This chain relies on a container to provide the "non-Python" dependencies for the steps prior to larnd-sim: ROOT, GENIE, Geant, edep-sim, etc. The container is built using Apptainer (formerly known as Singularity). The resulting .sif file can be used for running on a non-NERSC system. For running at NERSC, we use singularity2docker to convert the .sif to a Docker image, which then gets uploaded to Dockerhub ([here](https://hub.docker.com/layers/mjkramer/sim2x2/genie_edep.LFG_testing.20230228.v2/images/sha256-c012fe367b90079fc55196e736f1db8a7c8b598de1c7c2efee18a01359aaf968?context=explore)) and imported into Shifter.
+This chain relies on a container to provide the "non-Python" dependencies for the steps prior to larnd-sim: ROOT, GENIE, Geant, edep-sim, etc. The container is built using Apptainer (formerly known as Singularity). The resulting .sif file can be used for running on a non-NERSC system. For running at NERSC, we use singularity2docker to convert the .sif to a Docker image, which then gets uploaded to Dockerhub ([here](https://hub.docker.com/layers/mjkramer/sim2x2/genie_edep.LFG_testing.20230228.v2/images/sha256-c012fe367b90079fc55196e736f1db8a7c8b598de1c7c2efee18a01359aaf968?context=explore)) and imported into Shifter. The repository also contains a script (in `admin/`) to pull the container from DockerHub for use with Singularity if not using Shifter.
 
 The important point here is that the Shifter image is already imported and available to all users on Perlmutter, so there's nothing you need to do. If you'd like to enter the container interactively, do:
 
@@ -68,7 +68,7 @@ git clone https://github.com/DUNE/2x2_sim.git
 
 ## One-time setup
 
-The following needs to be run just once, in a fresh clone of the repo, from the host OS (e.g. a fresh login), not the container. It's responsible for setting up necessary Python virtual environments, etc. Run it from the top level of the `2x2_sim` directory:
+The following needs to be run just once, in a fresh clone of the repo, from the host OS (e.g. a fresh login), not the container. It's responsible for setting up necessary Python virtual environments, etc. Run it from the top level (or root) of the `2x2_sim` directory:
 
 ```bash
 admin/install_everything.sh
@@ -91,6 +91,14 @@ Within each of these subdirectories, there's a corresponding "run script", e.g. 
 ### Environment variables
 
 The run scripts do not take any command-line arguments. Instead, they are controlled entirely by environment variables which, by convention, begin with `ARCUBE_`. A couple of important common environment variables:
+
+- `ARCUBE_RUNTIME`: The container runtime to use when running the 2x2 sim. Current valid options are `SHIFTER` and `SINGULARITY`; the default option is `SHIFTER`.
+
+- `ARCUBE_CONTAINER`: Name of the container to use when running the 2x2 sim. The name is slightly different between use with Shifter (name of container on DockerHub) or Singularity (name of container .sif file).
+
+- `ARCUBE_CONTAINER_DIR`: Path/directory where the Singularity container is stored. Not used when using Shifter.
+
+- `ARCUBE_DIR`: The top-level (or root) location of the 2x2 sim directory (e.g. `/path/to/2x2_sim`). This is needed for Singularity to properly bind the directory to ensure it is mounted when using networked file systems.
 
 - `ARCUBE_OUT_NAME`: The name of the output directory. Output filenames will also be prefixed by `$ARCUBE_OUT_NAME`. By convention, we set `ARCUBE_OUT_NAME` to be the name of the "production", separated by a period from the abbreviated name of the step, e.g. `MiniRun3.larnd`
 
