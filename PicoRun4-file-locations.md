@@ -44,3 +44,7 @@ FNAL: `/pnfs/dune/tape_backed/users/mkramer/prod/PicoRun4/PicoRun4_1E17_RHC/Pico
 NERSC: `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/PicoRun4_1E17_RHC/PicoRun4_1E17_RHC.flow/FLOW`
 
 Web: https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/PicoRun4_1E17_RHC/PicoRun4_1E17_RHC.flow/FLOW/
+
+## Validation plots
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/PicoRun4_1E17_RHC/PicoRun4_1E17_RHC.plots/PLOTS/
