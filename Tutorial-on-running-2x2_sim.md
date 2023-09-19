@@ -55,7 +55,7 @@ This chain relies on a container to provide the "non-Python" dependencies for th
 The important point here is that the Shifter image is already imported and available to all users on Perlmutter, so there's nothing you need to do. If you'd like to enter the container interactively, do:
 
 ```bash
-shifter --image=mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2 -- /bin/bash --entrypoint /environment
+shifter --image=mjkramer/sim2x2:genie_edep.LFG_testing.20230228.v2 -- /bin/bash --init-file /environment
 ```
 
 If you need to rebuild or modify the container, see the [2x2Containers](https://github.com/lbl-neutrino/2x2Containers) repo.
