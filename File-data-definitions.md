@@ -1,3 +1,5 @@
+This page documents the file data definition for MiniRun4. The units and the data content may have been updated since the previous MiniRun's and the module0_flow processed Bern data. The intention of this page is to document the latest file data definition in the simulation and data, which should be relatively static from MiniRun4 onwards.
+
 ## MC Truth
 
 The MC truth is organized as two datasets: one for event summary information (the `mc_hdr`) and one for the particle stack (the `mc_stack`). This is a short explanation of the variables in each and their units (if applicable). The MC truth datasets are introduced in this form starting with the HDF5 converted edep-sim files and are the same for `larndsim` and `ndflow` output (although might have a different top-level name). Currently the MC simulation only uses GENIE as the event generator.
@@ -114,7 +116,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
 
 The final stage of the 2x2 simulation before reconstruction is the flow output. It contains charge and light datasets for the events and includes the same MC truth information as described above.
 
-Several variables for charge or light data use ticks as a unit where the tick rate is different between charge and light readout. The rates are:
+Several variables for charge or light data use ticks as a unit where the tick rate is different between charge and light readout. The clock rates in the current configuration are:
 + Charge: 10 MHz --> 0.1 us (microseconds) per tick
 + Light : 62 MHz --> 0.016 us (microseconds) per tick
 
@@ -155,7 +157,7 @@ Several variables for charge or light data use ticks as a unit where the tick ra
 + `t_drift` :       f8, drift time [ticks] (uses u8 in doc string)
 + `ts_pps` :        u8, PPS packet timestamp [ticks] (uses f8 in doc string)
 + `Q` :             f8, hit charge [ke-]
-+ `E` :             f8, hit energy [MeV]
++ `E` :             f8, hit energy ([GeV] in MiniRun4; it will be changed to [MeV] from MiniRun5) 
 
 ### `/charge/events`
 
