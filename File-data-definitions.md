@@ -77,6 +77,8 @@ These are the true particle trajectories (or paths) through the detector for all
 + `end_process`: physics process for the end of the trajectory as defined by GEANT4
 + `end_subprocess`: physics subprocess for the end of the trajectory as defined by GEANT4
 
+See the enums in the edep-sim [TG4Trajectory.h](https://github.com/ClarkMcGrew/edep-sim/blob/master/io/TG4Trajectory.h) (or GEANT4 docs) for process and subprocess codes.
+
 ### `segments` (previously `tracks`)
 
 These are the true energy deposits (or energy segments) for active parts of the detector from edep-sim. Each segment corresponds to some amount of energy deposited over some distance. Some variables are filled during the `larndsim` stage of processing.
@@ -110,6 +112,12 @@ These are the true energy deposits (or energy segments) for active parts of the 
 
 ## ndlar-flow output
 
+The final stage of the 2x2 simulation before reconstruction is the flow output. It contains charge and light datasets for the events and includes the same MC truth information as described above.
+
+Several variables for charge or light data use ticks as a unit where the tick rate is different between charge and light readout. The rates are:
++ Charge: 10 MHz --> 0.1 us (microseconds) per tick
++ Light : 62 MHz --> 0.016 us (microseconds) per tick
+
 ### `/light/events`
 
 + `id` : u8, unique identifier per event
@@ -141,10 +149,10 @@ These are the true energy deposits (or energy segments) for active parts of the 
 
 ### `/charge/calib_prompt_hits`
 
-+ `x` :             f8, pixel x location [mm]
-+ `y` :             f8, pixel y location [mm]
-+ `z` :             f8, pixel z location [mm]
-+ `t_drift` :       f8, drift time [ticks???] (uses u8 in doc string)
++ `x` :             f8, pixel x location [cm]
++ `y` :             f8, pixel y location [cm]
++ `z` :             f8, pixel z location [cm]
++ `t_drift` :       f8, drift time [ticks] (uses u8 in doc string)
 + `ts_pps` :        u8, PPS packet timestamp [ticks] (uses f8 in doc string)
 + `Q` :             f8, hit charge [ke-]
 + `E` :             f8, hit energy [MeV]
