@@ -6,6 +6,7 @@ Note:
 * Change in geometry: the center of the 2x2 LArTPC is at (0, -268, 1300) cm in (x, y, z) instead of (0, 42, 0) cm in MiniRun3
 * Variable name updates: See "File data definitions - Patch Notes" (https://github.com/DUNE/2x2_sim/wiki/File-data-definitions#mc-truth)
 * General simulation improvements: https://github.com/DUNE/2x2_sim/wiki/Production-changes-and-validation-findings#minirun4
+* The "pdg_id" in segments dataset is filled incorrectly.
 
 ## GENIE files (ghep, RooTracker)
 
