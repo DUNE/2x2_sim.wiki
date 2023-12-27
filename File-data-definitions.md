@@ -157,7 +157,7 @@ Several variables for charge or light data use ticks as a unit where the tick ra
 + `t_drift` :       f8, drift time [ticks] (uses u8 in doc string)
 + `ts_pps` :        u8, PPS packet timestamp [ticks] (uses f8 in doc string)
 + `Q` :             f8, hit charge [ke-]
-+ `E` :             f8, hit energy ([GeV] in MiniRun4; it will be changed to [MeV] from MiniRun5) 
++ `E` :             f8, hit energy [MeV] 
 
 ### `/charge/events`
 
