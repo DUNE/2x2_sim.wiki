@@ -134,8 +134,9 @@ Several variables for charge or light data use ticks as a unit where the tick ra
 
 ### `/light/sipm_hits` and `/light/sum_hits`
 + `id` : u4, unique identifier
-+ `tpc` : u1, tpc (adc) index for sum_hits (sipm_hits)
-+ `det` : u1, detector (channel) index for sum_hits (sipm_hits)
++ `adc_id / tpc` : u1, adc / tpc index for sipm_hits / sum_hits
++ `chan / det` : u1, channel / detector index for sipm_hits / sum_hits
++ `pos / boundary`: f4(3) / f4(3,2), (x,y,z) center of sipm / ((xmin,xmax), (ymin,ymax), (zmin,zmax)) boundary of detector sensitive surface
 + `sample_idx` : u2, sample index of peak within waveform
 + `ns` : f8, WR timestamp of waveform [ns]
 + `busy_ns` : f8, timestamp of peak relative to trigger [ns]
@@ -156,6 +157,8 @@ Several variables for charge or light data use ticks as a unit where the tick ra
 + `z` :             f8, pixel z location [cm]
 + `t_drift` :       f8, drift time [ticks] (uses u8 in doc string)
 + `ts_pps` :        u8, PPS packet timestamp [ticks] (uses f8 in doc string)
++ `io_group` :      u8, io group ID (PACMAN number)
++ `io_channel`      u8, io channel ID (related to PACMAN number & PACMAN UART Number)
 + `Q` :             f8, hit charge [ke-]
 + `E` :             f8, hit energy [MeV] 
 
@@ -188,9 +191,9 @@ For packet info, right now redirect to: https://larpix-control.readthedocs.io/en
 
 ### `/charge/raw_hits`
 
-+ `x_pix` :         f8, pixel x location [mm]
-+ `y_pix` :         f8, pixel y location [mm]
-+ `z_pix` :         f8, pixel z location [mm]
++ `x_pix` :         f8, pixel x location [cm]
++ `y_pix` :         f8, pixel y location [cm]
++ `z_pix` :         f8, pixel z location [cm]
 + `ts_pps` :        u8, PPS packet timestamp [ticks]
 + `ADC` :           u1, hit charge [ADC]
 
@@ -202,6 +205,12 @@ For packet info, right now redirect to: https://larpix-control.readthedocs.io/en
 + `type` :       u1,     type indicator for T0 algorithm used, see attr. ``type_lookup`` for value definitions
 
 ## Patch Notes
+
+### Changes for MiniRun5
++ Addition of position / boundary for light sipm / sum hits
++ Better descriptive variable names for light datasets (adc_id and chan)
++ Add io_group and io_channel to various hit datasets
++ Further standardize units to use cm for position(s)
 
 ### Changes for MiniRun4
 + Change `tracks` dataset to `segments` (larndsim/flow output)
