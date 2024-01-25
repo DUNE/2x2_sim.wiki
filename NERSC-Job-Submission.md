@@ -31,7 +31,7 @@ See the [NERSC page on interactive jobs](https://docs.nersc.gov/jobs/interactive
 
 ### Job Scripts
 
-The top-level [NERSC page on running jobs](https://docs.nersc.gov/jobs/) gives a good overview, but the following hopefully expands upon it and gives a more complete example. A job script starts out with a shell invocation (the she-bang) and a number of Slurm directives `#SBATCH` that define the resources for the job. The NERSC docs list some of the most common options and the [Slurm documentation](https://slurm.schedmd.com/documentation.html) contains the full list, with a (maybe) [helpful summary page here](https://slurm.schedmd.com/pdfs/summary.pdf).
+The top-level [NERSC page on running jobs](https://docs.nersc.gov/jobs/) gives a good overview, but the following hopefully expands upon it and gives a more complete example. A job script starts out with a shell invocation (the [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))) and a number of Slurm directives `#SBATCH` that define the resources for the job. The NERSC docs list some of the most common options and the [Slurm documentation](https://slurm.schedmd.com/documentation.html) contains the full list, with a (maybe) [helpful summary page here](https://slurm.schedmd.com/pdfs/summary.pdf).
 
 NERSC has a [page that can generate a basic job script](https://docs.nersc.gov/jobs/jobscript-generator/) for you that will simply submit another script (or executable) to the batch system. This script declares what resources the job needs and what commands or other scripts/executables to run. However the script generator assumes you need the entire node regardless of how many threads or GPUs you are actually using.
 
