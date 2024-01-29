@@ -12,7 +12,17 @@ When running jobs on NERSC (interactively or submitting to the queue) an account
 
 Jobs are submitted to different queues depending on the queue constraints and the user's desired outcomes. Each queue corresponds to a "Quality of Service" (QOS): Each queue has a different service level in terms of priority, run and submit limits, walltime limits, node-count limits, and cost. At NERSC, the terms "queue" and "QOS" are often used interchangeably [copied from NERSC docs].
 
-Futhermore, it is suggested to also take a look at the [NERSC best practices](https://docs.nersc.gov/jobs/best-practices/) page for how to effectively use NERSC and not slow down the system for everyone.
+Furthermore, it is suggested to also take a look at the [NERSC best practices](https://docs.nersc.gov/jobs/best-practices/) page for how to effectively use NERSC and not slow down the system for everyone.
+
+### Which Queue to Use
+
+NERSC lists twelve different available queues in the documentation, but for nearly all expected 2x2 development/work there are only a few that are relevant. These are the interactive and regular queues and their shared equivalents.
+
+If you need an interactive terminal/shell, then the correct queue is to submit to `interactive` or `shared_interactive` (specifying in the constraint if the job is CPU-only or needs GPUs).
+
+For jobs submitted to the batch system, the `shared` queue should be used rather than `regular` for most applications (this kind of contradicts the NERSC docs). If you think your job needs the resources offered by entire nodes please ask for advice from the production team.
+
+The other queues are for more specialized purposes or requirements, and are unlikely to be needed for typical 2x2 uses. If your NERSC allocation is exhausted, **do not** use the `overrun` queue, contact Matt or Callum.
 
 ### Interactive Jobs
 
@@ -33,14 +43,14 @@ See the [NERSC page on interactive jobs](https://docs.nersc.gov/jobs/interactive
 
 The top-level [NERSC page on running jobs](https://docs.nersc.gov/jobs/) gives a good overview, but the following hopefully expands upon it and gives a more complete example. A job script starts out with a shell invocation (the [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix))) and a number of Slurm directives `#SBATCH` that define the resources for the job. The NERSC docs list some of the most common options and the [Slurm documentation](https://slurm.schedmd.com/documentation.html) contains the full list, with a (maybe) [helpful summary page here](https://slurm.schedmd.com/pdfs/summary.pdf).
 
-NERSC has a [page that can generate a basic job script](https://docs.nersc.gov/jobs/jobscript-generator/) for you that will simply submit another script (or executable) to the batch system. This script declares what resources the job needs and what commands or other scripts/executables to run. However the script generator assumes you need the entire node regardless of how many threads or GPUs you are actually using.
+NERSC has a [page that can generate a basic job script](https://docs.nersc.gov/jobs/jobscript-generator/) for you that will simply submit another script (or executable) to the batch system. This script declares what resources the job needs and what commands or other scripts/executables to run. However the script generator assumes you need the entire node regardless of how many threads or GPUs you are actually using, and thus may need some minor editing to request accurate resources.
 
-Generally NERSC recommends writing a seperate script for all the actual commands, code, simulation, etc. that you want to run compared to the script that submits the job. This way both scripts can be modified seperately and is more flexible.
+Generally NERSC recommends writing a separate script for all the actual commands, code, simulation, etc. that you want to run compared to the script that submits the job. This way both scripts can be modified separately and is more flexible.
 
-One thing to note is that your script must be set to be executable (have executable permissions) for this to work. Otherwise you will get a `Permission denied` error from Slurm.
+One thing to note is that your script must be set to be executable (have executable permissions) for this to work, otherwise you will get a `Permission denied` error from Slurm.
 
 #### Shared Queue
-For tasks that need a small amount of resources, e.g. 4 or fewer threads or 1 GPU, there is a shared queue that can be used rather than requesting an entire 256 core machine to run a single-threaded program.
+For tasks that need a small amount of resources, e.g. 16 or fewer threads or 1-2 GPUs, there is a shared queue that can be used rather than requesting an entire 256 core machine to run a single-threaded program.
 
 Job scripts are submitted to the queue using the `sbatch` command. Here is an example of a job that only needs a single CPU thread and no GPU that uses the shared QOS:
 ```bash
@@ -176,7 +186,9 @@ srun -o /path/to/job_log_output2.txt /path/to/physics.sh --flags 456
 
 #### Debug Queue
 
-For developing and testing your code and if the job scripts will run on the compute nodes, there is a specific queue (QOS) called `debug` that has a max runtime of 30 minutes, which is designed to test if jobs start running, environment, etc. This can be useful if the regular queue has a long wait time (and might have a lower charge factor). To specify the debug QOS: `--qos=debug`.
+For developing and testing your code and if the job scripts will run on the compute nodes, there is a specific queue (QOS) called `debug` that has a max runtime of 30 minutes. This can be useful if the regular queue has a long wait time, and to specify the debug QOS: `--qos=debug`.
+
+The `debug` queue is for testing jobs that will eventually run using the `regular` queue. If your job is going to run using the `shared` queue, use that as well for testing if the job will run (maybe with a small(er) walltime to reduce the wait time).
 
 ### File transfer / storage / scratch
 
