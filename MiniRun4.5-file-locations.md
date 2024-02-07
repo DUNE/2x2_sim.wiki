@@ -26,6 +26,7 @@ Currently we're copying the flow and mlreco files for each iteration:
 
 ### NERSC
 
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/inputs_beta1`
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/inputs_beta2`
 
 ## "Live" upstream inputs
