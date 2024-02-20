@@ -8,11 +8,13 @@ A precursor to MiniRun5, MR4.5 uses the same edep-sim files (including the updat
 
 - `/pnfs/dune/persistent/users/mkramer/productions/MiniRun4.5_1E19_RHC/CAF_beta1`
 - `/pnfs/dune/persistent/users/mkramer/productions/MiniRun4.5_1E19_RHC/CAF_beta2`
+- `/pnfs/dune/persistent/users/mkramer/productions/MiniRun4.5_1E19_RHC/CAF_beta3`
 
 ### NERSC
 
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/CAF_beta1`
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/CAF_beta2`
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/CAF_beta3`
 
 ## "Snapshots" of upstream inputs
 
@@ -38,3 +40,4 @@ Available at NERSC, but be advised that these are liable to get overwritten duri
 ## Failure logs
 
 - https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/failure_logs_beta2/
+- https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/failure_logs_beta3/
