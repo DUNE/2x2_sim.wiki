@@ -1,5 +1,7 @@
 # MiniRun4.5_1E19_RHC
 
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/
+
 A precursor to MiniRun5, MR4.5 uses the same edep-sim files (including the updated geometry) as MR5, but an older version of larnd-sim (essentially the version used for MR4). MR4.5 mainly serves as a testbed for the integration of the entire chain, including Minerva, reco, and CAF making. We are providing multiple iterations of the CAFs for debugging and analysis development. As of `beta3`, we are able to produce ~940 files out of the 1000-file dataset.
 
 ## CAF files
@@ -18,9 +20,7 @@ A precursor to MiniRun5, MR4.5 uses the same edep-sim files (including the updat
 
 ## "Snapshots" of upstream inputs
 
-Currently we're copying the flow and mlreco files for each iteration:
-
-(TODO: Update below after copy of `inputs_beta2` is complete)
+Currently (as of `beta3`) we're publishing the flow, mlreco, MINERvA, and GENIE files (i.e. the direct inputs to the CAF maker):
 
 ### FNAL
 
@@ -30,6 +30,7 @@ Currently we're copying the flow and mlreco files for each iteration:
 
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/inputs_beta1`
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/inputs_beta2`
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun4.5_1E19_RHC/inputs_beta3`
 
 ## "Live" upstream inputs
 
