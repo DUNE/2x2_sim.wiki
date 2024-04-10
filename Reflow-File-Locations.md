@@ -7,6 +7,9 @@ NERSC: /global/cfs/cdirs/dune/www/data/Module1/TPC12/reflow-test
 
 Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
+### v5:
+Use module1 gain numbers. Made with commit b9b94315b70961002893f08aa25a8483412d3f48
+
 ### v4:
 Adds files to generate wvfm deconv input files, and then uses these files as input. Made with commit 41c0e8260fe621874f656d04c87bdfb73df4894f
 
