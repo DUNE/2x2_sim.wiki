@@ -10,7 +10,7 @@ We are currently on "`beta1`" of these outputs. Failure rate: 2 runs out of 1024
 
 ### FNAL
 
-- `/pnfs/dune/scratch/users/mkramer/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta1/`
+- `/exp/dune/data/users/noeroy/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta1/`
 
 
 ### NERSC
@@ -24,7 +24,8 @@ Currently (as of `beta1`) we're publishing the flow, mlreco, MINERvA, and GENIE 
 
 ### FNAL
 
-- `/pnfs/dune/scratch/users/mkramer/prod/MiniRun5_1E19_RHC/`
+- `/exp/dune/data/users/noeroy/prod/MiniRun5_1E19_RHC/` for Minerva and MLReco
+- `/pnfs/dune/persistent/users/noeroy/prod/MiniRun5_1E19_RHC/`for the others 
 
 Except for MLReco which are temporarily here:
 - `/pnfs/dune/scratch/users/noeroy/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.mlreco_analysis.beta1/MLRECO_ANA/`
