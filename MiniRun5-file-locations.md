@@ -6,6 +6,15 @@ MiniRun5 is a 1E19 POT sample used mainly as a testbed for the latest improvemen
 
 We are currently on "`beta1`" of these outputs. Failure rate: 2 runs out of 1024 for the whole chain
 
+Simulation update notes for MiniRun5 beta 1 compared to MiniRun4:
+- File naming convention:
+  - .ghep.root ->.GHEP.root
+  - gtrac->GTRAC
+  - .h5->.hdf5
+- Improved detector geometry (https://github.com/DUNE/2x2_sim/tree/develop/geometry/Merged2x2MINERvA_v4). Now the 2x2 center is at (0, 0, 0) in (x, y, z) instead of (0, -268, 1300) cm in MiniRun4. The gap between the last upstream Mx2 and first downstream Mx2 planes is 3.5 m.
+- Interaction ID renumbering so it won't skip events that don't have segments in 2x2 or Mx2. Add the rock interaction indicator in run number / run id to GENIE (GHEP) which further forms interaction ID / vertex_id . Previously, this information was only available from spill builder and onwards. See PicoRun[4](https://github.com/DUNE/2x2_sim/wiki/PicoRun4-file-locations) and [4.1](https://github.com/DUNE/2x2_sim/wiki/PicoRun4.1-file-locations) notes.
+
+
 ## CAF files
 
 ### FNAL
