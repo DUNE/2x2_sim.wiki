@@ -27,8 +27,6 @@ Currently (as of `beta1`) we're publishing the flow, mlreco, MINERvA, and GENIE 
 - `/exp/dune/data/users/noeroy/prod/MiniRun5_1E19_RHC/` for Minerva and MLReco
 - `/pnfs/dune/persistent/users/noeroy/prod/MiniRun5_1E19_RHC/`for the Flow and Larndsim
 
-Except for MLReco which are temporarily here:
-- `/pnfs/dune/scratch/users/noeroy/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.mlreco_analysis.beta1/MLRECO_ANA/`
 
 ### NERSC
 
