@@ -7,6 +7,9 @@ NERSC: /global/cfs/cdirs/dune/www/data/Module1/TPC12/reflow-test
 
 Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
+### v6:
+Pull in the develop branch and made it play nice. bfcc0ea335a8ec2447f55de5876705bb0c245e62
+
 ### v5:
 Use module1 gain numbers. Made with commit b9b94315b70961002893f08aa25a8483412d3f48
 
