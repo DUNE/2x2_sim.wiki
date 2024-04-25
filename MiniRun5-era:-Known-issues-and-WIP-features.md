@@ -4,7 +4,7 @@
 - Add light backtracking info for light hits
 - [Temporary fix available] In larnd-sim, the true segments are not updated with “quenching” and “drifting”
 - ndlar_flow would crash if you don’t pass all segments
-- In MR5 beta 1, the x and z are flipped in the “segments” dataset (https://github.com/DUNE/larnd-sim/pull/204)
+- [Fixed in a feature branch] In MR5 beta 1, the x and z are flipped in the “segments” dataset (https://github.com/DUNE/larnd-sim/pull/204)
 - The y position has a increasing shift from bottom with respect to its corresponded true segments (https://indico.fnal.gov/event/64244/contributions/288617/attachments/176623/240114/minirun5_spatial_offset___2x2_simulation_calibration___8april2024.pdf)
 - In ndlar_flow use a non physical value for filling the backtracking values (https://github.com/DUNE/ndlar_flow/issues/115)
 - Propagate “event_id” in the backtracking information in ndlar_flow (https://github.com/DUNE/ndlar_flow/issues/115)
