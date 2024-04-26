@@ -405,6 +405,22 @@ export ARCUBE_INDEX=0
 ./run_cafmaker.sh
 ```
 
+### Validation plots
+
+```bash
+cd $TWOBYTWO_SIM/run-validation
+
+export ARCUBE_EDEP_NAME=Tutorial.convert2h5
+export ARCUBE_LARND_NAME=Tutorial.larnd
+export ARCUBE_FLOW_NAME=Tutorial.flow
+export ARCUBE_OUT_NAME=Tutorial.plots
+export ARCUBE_INDEX=0
+
+./run_validation.sh
+```
+
+This will produce PDFs of plots under `$ARCUBE_OUTDIR_BASE/run-validation`.
+
 ## Other stuff
 
 ### Container definitions
