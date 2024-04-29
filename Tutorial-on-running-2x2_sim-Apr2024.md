@@ -410,6 +410,8 @@ export ARCUBE_INDEX=0
 ```bash
 cd $TWOBYTWO_SIM/run-validation
 
+export ARCUBE_RUNTIME=SHIFTER
+export ARCUBE_CONTAINER=mjkramer/sim2x2:ndlar011
 export ARCUBE_EDEP_NAME=Tutorial.convert2h5
 export ARCUBE_LARND_NAME=Tutorial.larnd
 export ARCUBE_FLOW_NAME=Tutorial.flow
