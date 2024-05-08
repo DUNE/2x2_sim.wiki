@@ -14,27 +14,26 @@ There is one entry per GENIE interaction in the array.
 + `target`: the Z value of the struck nucleus
 + `reaction`: an integer enumeration for the different GENIE reactions. Positive int for neutrino, negative int for anti-neutrino events. Some numbers reserved for future use.
 ```    
-    "QES" : 1,
-    "1Kaon" : 2,
-    "DIS" : 3,
-    "RES" : 4,
-    "COH" : 5,
-    "DFR" : 6,
-    "NuEEL" : 7,
-    "IMD": 8,
-    "AMNuGamma": 9,
-    "MEC": 10,
-    "CEvNS": 11,
-    "IBD": 12,
-    "GLR": 13,
-    "IMDAnh": 14,
-    "PhotonCOH": 15,
-    "PhotonRES": 16,
-    "1Pion": 17,
-    "DMEL": 101,
-    "DMDIS": 102,
-    "DME": 103,
-
+QES       : 1
+1Kaon     : 2
+DIS       : 3
+RES       : 4
+COH       : 5
+DFR       : 6
+NuEEL     : 7
+IMD       : 8
+AMNuGamma : 9
+MEC       : 10
+CEvNS     : 11
+IBD       : 12
+GLR       : 13
+IMDAnh    : 14
+PhotonCOH : 15
+PhotonRES : 16
+1Pion     : 17
+DMEL      : 101
+DMDIS     : 102
+DME       : 103
 ```
 + `isCC`: True if charged-current event, False if neutral-current event
 + `isXYZ`: boolean flags for identifying interaction types, which come from the GENIE reaction string, and are mutually exclusive; currently supported types:
