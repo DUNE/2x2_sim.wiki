@@ -102,7 +102,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
 + `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
 + `segment_id`: the segment ID number
-+ `traj_id`: the trajectory (track) ID of the edep-sim trajectory that created this energy deposit
++ `traj_id`: the original edep-sim trajectory (track) ID of the trajectory that created this energy deposit, not unique within a file, guaranteed to be unique for each vertex
 + `x_start`: the x start position [cm]
 + `y_start`: the y start position [cm]
 + `z_start`: the z start position [cm]
