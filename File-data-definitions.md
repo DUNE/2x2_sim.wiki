@@ -62,8 +62,8 @@ These are the true particle trajectories (or paths) through the detector for all
 
 + `event_id`: unique ID for an interesting window of time; for beam events this corresponds to a spill
 + `vertex_id`: the vertex ID number, corresponds to an individual generator interaction
-+ `traj_id`: the monotonic trajectory (track) ID, guaranteed to be unique within a file
-+ `local_traj_id`: the original edep-sim trajectory (track) ID, may not be unique
++ `traj_id`: the original edep-sim trajectory (track) ID, not unique within a file, guaranteed to be unique for each vertex
++ `file_traj_id`: the trajectory id that is unique within a file
 + `parent_id`: the trajectory (track) ID of the parent trajectory, if the trajectory is a primary particle the ID is -1
 + `E_start`: the total energy in [MeV] at the start of the trajectory
 + `pxyz_start`: the momentum 3-vector (px, py, pz) in [MeV] at the start of the trajectory
