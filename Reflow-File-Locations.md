@@ -7,6 +7,9 @@ NERSC: /global/cfs/cdirs/dune/www/data/Module1/TPC12/reflow-test
 
 Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
+### v7:
+Fixed Charge-Light matching. 63c75f443cd6a80096d42f58e666cd9fa363eefd
+
 ### v6:
 Pull in the develop branch and made it play nice. bfcc0ea335a8ec2447f55de5876705bb0c245e62
 
