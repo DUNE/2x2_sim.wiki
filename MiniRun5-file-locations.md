@@ -54,3 +54,19 @@ Available at NERSC, but be advised that these are liable to get overwritten duri
 
 - https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun5_1E19_RHC/failure_logs_beta1_final/
 - https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun5_1E19_RHC/failure_logs_beta2a/
+
+
+## Software versions
+- beta2a
+
+https://github.com/DUNE/larnd-sim/tree/MiniRun5-beta2
+
+https://github.com/DUNE/ndlar_flow/tree/MiniRun5-beta2
+
+https://github.com/DeepLearnPhysics/edep2supera/tree/v1.3.1
+
+https://github.com/DeepLearnPhysics/flow2supera/tree/v3.0.1
+
+https://github.com/DeepLearnPhysics/lartpc_mlreco3d/tree/v2.9.5
+
+https://github.com/DUNE/ND_CAFMaker/tree/v4.6.3
