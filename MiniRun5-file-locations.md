@@ -4,9 +4,11 @@ https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun5_1
 
 MiniRun5 is a 1E19 POT sample used mainly as a testbed for the latest improvements to larnd-sim and flow, and as a precursor to "the big one". The edep-sim and Minerva outputs are frozen, but there will likely be multiple iterations of the larnd-sim and flow outputs, mlreco and CAFs. 
 
-We are currently on "`beta1`" of these outputs. Failure rate: 2 runs out of 1024 for the whole chain
+- "`beta1`": Failure rate: 2 runs out of 1024 for the whole chain
 
-Simulation update notes for MiniRun5 beta 1 compared to MiniRun4:
+- We are currently at `beta2a` version of the run, current failure is 142 runs our of 1024 for the whole chain. Failure are at Flow level and seem to be related to flash finder and is under investigation.
+
+Simulation update notes for MiniRun5  compared to MiniRun4:
 - File naming convention:
   - .ghep.root ->.GHEP.root
   - gtrac->GTRAC
@@ -20,12 +22,12 @@ Simulation update notes for MiniRun5 beta 1 compared to MiniRun4:
 ### FNAL
 
 - `/exp/dune/data/users/noeroy/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta1/`
-
+- `/exp/dune/data/users/noeroy/prod/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta2a/`
 
 ### NERSC
 
 - `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta1`
-
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun5_1E19_RHC/MiniRun5_1E19_RHC.caf.beta2a`
 
 ## "Snapshots" of upstream inputs
 
@@ -51,3 +53,4 @@ Available at NERSC, but be advised that these are liable to get overwritten duri
 ## Failure logs
 
 - https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun5_1E19_RHC/failure_logs_beta1_final/
+- https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun5_1E19_RHC/failure_logs_beta2a/
