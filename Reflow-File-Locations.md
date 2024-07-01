@@ -7,6 +7,9 @@ NERSC: /global/cfs/cdirs/dune/www/data/Module1/TPC12/reflow-test
 
 Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
+### v8:
+Small set of runs with different triggers. de845cc301171a88abdd11303697f8303006dab8
+
 ### v7:
 Fixed Charge-Light matching. 63c75f443cd6a80096d42f58e666cd9fa363eefd
 
