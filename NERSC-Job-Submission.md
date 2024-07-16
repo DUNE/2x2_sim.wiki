@@ -83,7 +83,7 @@ Job scripts are submitted to the queue using the `sbatch` command. Here is an ex
 #SBATCH --output=/path/to/physics_job.log
 
 #Script or commands to run
-/path/to/physics.sh --flag 999
+srun /path/to/physics.sh --flag 999
 ```
 
 Once the job script is ready, it can be sent to the queue using the `sbatch` command. It can be used with no command line options/flags which uses the directives in the script or default values.
@@ -211,3 +211,32 @@ As an optional directive when submitting jobs, an email alert can be setup to be
 ```
 
 Jobs can be cancelled using the `scancel` command which kills job(s) based on the $JobID. The $JobID can be found using `sqs` or `squeue` (and some other methods) and then used to kill a job (or multiple) like so: `scancel $JobID1 $JobID2`
+
+### Containers
+
+Jobs can be run in containers to provide an environment or other necessary programs. The container needs to be part of the NERSC container registry, and NERSC only supports Shifter and Podman-HPC as container technologies (note that Singularity/Apptainer is not supported). To use a container you need to request it as part of the `SBATCH` options in the job submission script and then add the container runtime to the commands in the script.
+
+```bash
+#!/bin/bash
+#Same options as before
+#SBATCH --qos=shared
+#SBATCH --constraint=cpu
+#SBATCH --job-name PHYSICS_TEST
+#SBATCH --account=dune
+#SBATCH --time=4:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --mem=4GB
+#SBATCH --output=/path/to/physics_job.log
+
+#Request container image from the NERSC registry
+#SBATCH --image=registry/image:tag
+
+#Script or commands to run
+#Note the addition of shifter as part of the command preceding the python invocation
+srun shifter python script.py
+```
+Containers can be used in interaction jobs by adding the `--image` flag as part of the `salloc` request. For example:
+```
+salloc -N 1 -t 60 -C cpu -q interactive --image=registry/image:tag
+```
