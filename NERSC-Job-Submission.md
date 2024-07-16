@@ -2,7 +2,7 @@
 
 NERSC maintains a fairly detailed set of documentation pages on how to submit jobs, monitor jobs, cluster resources, etc. which can be found here: https://docs.nersc.gov/jobs/
 
-However it is a lot of information and can get fairly technical, so this page is designed to distill down some of that information to get a quick start for submitting jobs on Perlmutter. This page is aimed at relatively small workflows and for developing code, it is not designed to run large scale production.
+However it is a lot of information and can get fairly technical, so this page is designed to distill down some of that information to get a quick start for submitting jobs on Perlmutter. This page is aimed at relatively small workflows and for developing code, it is not designed to run large scale production. Additionally here is a [link to some slides](https://www.nersc.gov/assets/Uploads/05-Running-Jobs-Feb2024.pdf) on job submission from the NERSC New Users training
 
 NERSC uses Slurm for cluster/resource management and job scheduling. [Slurm](https://slurm.schedmd.com/documentation.html) is responsible for allocating resources to users, providing a framework for starting, executing and monitoring work on allocated resources and scheduling work for future execution [copied from NERSC docs]. So if you are familiar with Slurm, then a lot of this will feel familiar.
 
