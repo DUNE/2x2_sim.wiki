@@ -134,8 +134,13 @@ export OMP_NUM_THREADS=1
 export OMP_PLACES=threads
 export OMP_PROC_BIND=spread
 
-#run the application: 
+#run a multi-threaded application in a single process using all 256 cores: 
 srun -n 1 -c 256 --cpu_bind=cores /path/to/physics.sh --flags 123
+
+# OR:
+
+# run a single-threaded application in 256 parallel processes:
+srun -n 256 -c 1 /path/to/physics_single_threaded.sh --flags 123
 ```
 This script will submit a job for one node (with all its resources) that runs the `physics.sh` script with some flags to the regular queue and using the DUNE allocation.
 
