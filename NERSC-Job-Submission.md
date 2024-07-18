@@ -139,10 +139,12 @@ srun -n 1 -c 256 --cpu_bind=cores /path/to/physics.sh --flags 123
 
 # OR:
 
-# run a single-threaded application in 256 parallel processes:
+# run a single-threaded application in 256 parallel processes (tasks):
 srun -n 256 -c 1 /path/to/physics_single_threaded.sh --flags 123
 ```
 This script will submit a job for one node (with all its resources) that runs the `physics.sh` script with some flags to the regular queue and using the DUNE allocation.
+
+If you want to have each task process a separate input file, you can use (for a single-node job) the `SLURM_LOCALID` environment variable, which runs from 0 to `tasks_per_node - 1`. This can be used as an index into an array of input paths. A generalization for multi-node jobs is `$((SLURM_NODEID*SLURM_NTASKS_PER_NODE + SLURM_LOCALID))`.
 
 Another example is below using the long form of the options but is otherwise very similar. See the top-level [NERSC page on running jobs](https://docs.nersc.gov/jobs/) for the list of options and their descriptions.
 ```bash
