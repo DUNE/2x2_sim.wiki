@@ -247,3 +247,12 @@ Containers can be used in interaction jobs by adding the `--image` flag as part 
 ```
 salloc -N 1 -t 60 -C cpu -q interactive --image=registry/image:tag
 ```
+#### Container to Run a Jupyter Kernel
+
+```shifter --image=<imgname> python3 -m ipykernel install --prefix $HOME/.local --name env --display-name MyEnvironment```
+
+Go to kernel.json it displays and add these two lines before python3 path:
+```
+"shifter",
+"--image=deeplearnphysics/larcv2:ub20.04-cuda11.6-pytorch1.13-larndsim",
+```
