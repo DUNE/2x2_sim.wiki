@@ -74,3 +74,23 @@ https://github.com/DeepLearnPhysics/flow2supera/tree/v3.0.1
 https://github.com/DeepLearnPhysics/lartpc_mlreco3d/tree/v2.9.5
 
 https://github.com/DUNE/ND_CAFMaker/tree/v4.6.3
+
+# MiniRun5 systematic production (W_ION)
+
+MiniRun production that varied the ionization potential (W_ion) parameter in larnd-sim to +/-3 sigma (to 25.1 and 22.7 eV respectively) from its nominal value (23.6 eV). The GENIE and edep-sim inputs are the same as MR5 beta1 and produced new files for larnd-sim and the rest of the simulation chain, including CAFs. This production was primarily run at ANL, but for some technical difficulties the CAF stage was performed at NERSC.
+
+Files are available at NERSC and FNAL. In each directory below there is a sub-directory for each stage of the 2x2 simulation (if present on the cluster). For example, CAFs can be found in `MiniRun5_Systematics_W_ION_22.7.caf`.
+ 
+### NERSC
+
+- `/global/cfs/projectdirs/dune/www/data/2x2/simulation/productions/MiniRun5_Systematics_W_ION_22.7`
+- `/global/cfs/projectdirs/dune/www/data/2x2/simulation/productions/MiniRun5_Systematics_W_ION_25.1`
+
+### FNAL
+The directories on FNAL do not contain the GENIE or edep-sim inputs; see the MR5 beta1 directories for those inputs.
+- `/pnfs/dune/persistent/users/cuddandr/2x2_production/MiniRun5_Systematics_W_ION_22.7`
+- `/pnfs/dune/persistent/users/cuddandr/2x2_production/MiniRun5_Systematics_W_ION_25.1`
+
+Inside the directories above they link to the original files located here except for CAFs
+- `/pnfs/dune/persistent/users/fmaha/productions/MiniRun5_Systematics_W_ION_22.7`
+- `/pnfs/dune/persistent/users/fmaha/productions/MiniRun5_Systematics_W_ION_25.1`
