@@ -24,7 +24,7 @@ Specific status update specific for MiniRun6 are presented here:
 
 ### NERSC
 
-- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6/MiniRun6_1E19_RHC.caf`
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6_1E19_RHC/MiniRun6_1E19_RHC.caf/`
 
 ## "Snapshots" of upstream inputs
 
