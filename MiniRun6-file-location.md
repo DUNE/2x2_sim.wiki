@@ -20,7 +20,7 @@ Specific status update specific for MiniRun6 are presented here:
 
 ### FNAL
 
-- `//exp/dune/data/users/noeroy/prod/MiniRun6_1E19_RHC/MiniRun6_1E19_RHC.caf`
+- `/exp/dune/data/users/noeroy/prod/MiniRun6_1E19_RHC/MiniRun6_1E19_RHC.caf`
 
 ### NERSC
 
