@@ -1,0 +1,62 @@
+# MiniRun6_1E19_RHC
+
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6_1E19_RHC/
+
+MiniRun6 is a 1E19 POT sample produced with the new SPINE (ex-mlreco) framework and weights, CAFs placeholders for charge-light matching, CAfs truth maching with edep-sim. 
+
+The edep-sim and Minerva outputs are frozen and kept from MiniRun5.
+
+- Still ~10% of failure in flow assumed due to the hit merging step, still under investigation. The remaining files will be added as soon as it's fixed.
+
+
+Specific status update specific for MiniRun6 are presented here: 
+
+- For Spine [September Workshop presentation](https://indico.fnal.gov/event/65086/contributions/297441/attachments/181155/248364/20240904%202x2%20DUNE-ND%20Prototypes%20Workshop%20-%20SPINE%20Reconstruction.pdf)
+- For CAFs [DUNE-doc-31816-v1](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=31816&filename=CAF_workshop_Sep24.pdf&version=1)
+
+
+
+## CAF files
+
+### FNAL
+
+- `//exp/dune/data/users/noeroy/prod/MiniRun6_1E19_RHC/MiniRun6_1E19_RHC.caf`
+
+### NERSC
+
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6/MiniRun6_1E19_RHC.caf`
+
+## "Snapshots" of upstream inputs
+
+
+### FNAL
+
+- `/exp/dune/data/users/noeroy/prod/MiniRun6_1E19_RHC/` for Minerva and Spine
+- `/pnfs/dune/persistent/users/noeroy/prod/MiniRun6_1E19_RHC/`for the Flow and Larndsim
+
+
+### NERSC
+
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6_1E19_RHC/`
+
+
+## "Live" upstream inputs
+
+Available at NERSC, but be advised that these are liable to get overwritten during later iterations:
+
+- `/pscratch/sd/d/dunepr/output/MiniRun6/`
+
+
+
+## Software versions
+
+https://github.com/DUNE/larnd-sim/tree/MiniRun6-v1
+
+https://github.com/DUNE/ndlar_flow/tree/MiniRun6-v1
+
+https://github.com/DeepLearnPhysics/flow2supera/tree/v4.1.1
+
+https://github.com/DeepLearnPhysics/spine/tree/v0.1.0
+
+https://github.com/DUNE/ND_CAFMaker/tree/v4.6.5
+
