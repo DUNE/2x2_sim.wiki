@@ -7,6 +7,9 @@ NERSC: /global/cfs/cdirs/dune/www/data/Module1/TPC12/reflow-test
 
 Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
+### v9:
+Pulled develop, changed to external trigger, and aligned with proto_nd_flow configurations. 8a82b62471affa0cb592db7d33193ee8e89c1f7b
+
 ### v8:
 Small set of runs with different triggers. de845cc301171a88abdd11303697f8303006dab8
 
