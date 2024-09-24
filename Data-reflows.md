@@ -1,0 +1,118 @@
+**2x2 Data \- 2024 July**  
+**Run period:** July 8, 2024 \- July 12, 2024  
+**Electric field setup:** nominal field 0.5 kV/cm  
+**Beam-on triggers (forward to pacman io\_group 5):** trigger on NuMI spill   
+**Beam-off triggers (forward to pacman io\_group 6):** trigger on light threshold, dominated by cosmic activities
+
+**V1**  
+**Files location:**
+
+- Sandbox charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v1/charge\_data/flow\_files\_beam\_only  
+- Sandbox charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v1/charge\_data/flow\_files  
+- Sandbox light flow files  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v1/light\_data/flow\_files
+
+- All charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july10\_2024  
+- All charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july10\_2024
+
+**ndlar\_flow commit:** 5f4265dc56d8c28546dcbe2dbdd6e3f0defdaf0b
+
+**Notes:**
+
+- Reduced sync noise cut from 100 milliseconds to 10 microseconds  
+- Switched beam trigger IO group from 4 to 5
+
+**V2**  
+**Files location:**
+
+- Sandbox charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v2/charge\_data/flow\_files\_beam\_only  
+- Sandbox charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v2/charge\_data/flow\_files  
+- Sandbox light flow files  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v2/light\_data/flow\_files
+
+- All charge flow files | beam-only (Same as v1)  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july10\_2024  
+- All charge flow files | full files (including beam on and off triggers) (Same as v1)  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july10\_2024
+
+
+  
+**ndlar\_flow commit:** 5f4265dc56d8c28546dcbe2dbdd6e3f0defdaf0b
+
+**Changes compare to the previous version:**
+
+* Same flow files as v1, but in the context of sandbox v2, which (unlike sandbox v1) has the correct set of MINERvA files for the sandbox time period
+
+**V3**  
+**Files location:**
+
+- All charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july10\_2024
+
+
+  
+**ndlar\_flow commit:** 294c1086f29450c15acccf11d65a6ae1bdca6b82
+
+**Changes compare to the previous version:**
+
+- Fixed the pedestal lookup (still using network-dependent base-2 unique IDs)
+
+
+**V4**  
+**Files location:**
+
+- Sandbox charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v4/charge\_data/flow\_files\_beam\_only  
+- Sandbox charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v4/charge\_data/flow\_files  
+- Sandbox light flow files  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v4/light\_data/flow\_files
+
+- All charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july10\_2024  
+- All charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july10\_2024  
+- All light flow files  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_light/REFLOW/v4
+
+**ndlar\_flow commit:** eceee488856ef38a85ca3ade0af1934ecc147ef4
+
+**Changes compare to the previous version:**
+
+- Use correct channel for pedestal substraction (now using network-agnostic and base-10 unique IDs)  
+- Light channel mapping updates updates  
+- Inclusion of the calib\_final\_hits dataset  
+* 
+
+**V5**  
+**Files location:**
+
+- All charge flow files | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july10\_2024  
+- All charge flow files | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july8\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july10\_2024  
+- All light flow files  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_light/REFLOW/v5
+
+**ndlar\_flow commit:** af6415fa9c8bb8f1d919aea9159dbf62cf420a8b
+
+**Changes compare to the previous version:**
+
+- Add Timestamp calibration to account for pacman clock drift   
+- Updates in light channel mapping  
+- Minor updates in flash making
