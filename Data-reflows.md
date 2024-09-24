@@ -95,7 +95,7 @@
 - Use correct channel for pedestal substraction (now using network-agnostic and base-10 unique IDs)  
 - Light channel mapping updates updates  
 - Inclusion of the calib\_final\_hits dataset  
-* 
+
 
 **V5**  
 **Files location:**
