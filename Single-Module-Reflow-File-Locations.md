@@ -1,5 +1,4 @@
-
-## Module 1
+# Module 1
 
 Flowed files can be found at 
 
@@ -36,3 +35,9 @@ Includes charge and light, made with commit a64e7eb20329db7314aa95382cf6cba7806d
 
 ### v0:
 Initial flow, only includes charge information
+
+# Module 2
+
+NERSC: /global/cfs/cdirs/dune/www/data/Module2/reflow/
+
+Portal: https://portal.nersc.gov/project/dune/data/Module2/reflow/
