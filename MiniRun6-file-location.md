@@ -14,7 +14,8 @@ Specific status update specific for MiniRun6 are presented here:
 - For Spine [September Workshop presentation](https://indico.fnal.gov/event/65086/contributions/297441/attachments/181155/248364/20240904%202x2%20DUNE-ND%20Prototypes%20Workshop%20-%20SPINE%20Reconstruction.pdf)
 - For CAFs [DUNE-doc-31816-v1](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=31816&filename=CAF_workshop_Sep24.pdf&version=1)
 
-
+Also see [PicoRun 6.1 file locations and changes](https://github.com/DUNE/2x2_sim/wiki/PicoRun6.1-file-locations).
+Also see [MiniRun 6 known issues](https://github.com/DUNE/2x2_sim/wiki/MiniRun6-era:-Known-issues-and-WIP-features).
 
 ## CAF files
 
