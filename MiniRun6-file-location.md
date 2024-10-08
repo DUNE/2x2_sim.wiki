@@ -20,6 +20,8 @@ Specific status update specific for MiniRun6 are presented here:
      - Enable pre-calculated normalised time profile instead of calculating it during the simulation (~1E-6 differences in values)
      - Not include first photon arrival time if the setup is not threshold triggered
      - Only allow one light trigger per event
+- For ndlar_flow
+  - Minor bug fix for light flash making (see [PR#137](https://github.com/DUNE/ndlar_flow/pull/137))
 - For Spine [September Workshop presentation](https://indico.fnal.gov/event/65086/contributions/297441/attachments/181155/248364/20240904%202x2%20DUNE-ND%20Prototypes%20Workshop%20-%20SPINE%20Reconstruction.pdf)
 - For CAFs [DUNE-doc-31816-v1](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=31816&filename=CAF_workshop_Sep24.pdf&version=1)
 
