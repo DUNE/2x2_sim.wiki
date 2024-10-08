@@ -20,5 +20,6 @@ If it is not specified, the issues listed below affect all MR6 samples. See the 
 - Reconstruction -- SPINE
   - The training sample (mpvmpr) uses old responses
 - Reconstruction -- Pandora
+- Mx2
 - CAF
 
