@@ -2,19 +2,28 @@
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6_1E19_RHC/
 
-MiniRun6 is a 1E19 POT sample produced with the new SPINE (ex-mlreco) framework and weights, CAFs placeholders for charge-light matching, CAfs truth maching with edep-sim. 
+MiniRun6 is a 1E19 POT sample produced with updated backtracking and updated light configuration in larndsim, the new SPINE (ex-mlreco) framework and weights, CAFs placeholders for charge-light matching, CAfs truth maching with edep-sim. 
 
 The edep-sim and Minerva outputs are frozen and kept from MiniRun5.
 
 - Still ~10% of failure in flow assumed due to the hit merging step, still under investigation. The remaining files will be added as soon as it's fixed.
 
-
 Specific status update specific for MiniRun6 are presented here: 
 
+- For larndsim 
+  - Backtracking (see [PR#246](https://github.com/DUNE/larnd-sim/pull/246))
+     - Use projected track distance to pixel to decide the range for backtracking
+     - Add trajectory fraction in backtracking information
+  - Light simulation (see [PR#247](https://github.com/DUNE/larnd-sim/pull/247))
+     - Enable sampling from photon t0 from the LUT t0 profile instead of using the average t0
+     - Enable measured SiPM model instead of the exponential RLC model
+     - Enable pre-calculated normalised time profile instead of calculating it during the simulation (~1E-6 differences in values)
+     - Not include first photon arrival time if the setup is not threshold triggered
+     - Only allow one light trigger per event
 - For Spine [September Workshop presentation](https://indico.fnal.gov/event/65086/contributions/297441/attachments/181155/248364/20240904%202x2%20DUNE-ND%20Prototypes%20Workshop%20-%20SPINE%20Reconstruction.pdf)
 - For CAFs [DUNE-doc-31816-v1](https://docs.dunescience.org/cgi-bin/sso/RetrieveFile?docid=31816&filename=CAF_workshop_Sep24.pdf&version=1)
 
-Also see [PicoRun 6.1 file locations and changes](https://github.com/DUNE/2x2_sim/wiki/PicoRun6.1-file-locations).
+Also see [PicoRun 6.1 file locations and changes](https://github.com/DUNE/2x2_sim/wiki/PicoRun6.1-file-locations).\
 Also see [MiniRun 6 known issues](https://github.com/DUNE/2x2_sim/wiki/MiniRun6-era:-Known-issues-and-WIP-features).
 
 ## CAF files
