@@ -22,5 +22,5 @@ If it is not specified, the issues listed below affect all MR6 samples. See the 
 - Reconstruction -- Pandora
 - Mx2
 - CAF
-  - Add pandora
+  - Missing pandora merged CAFs
 
