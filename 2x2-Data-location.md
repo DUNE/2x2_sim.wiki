@@ -9,11 +9,11 @@ https://portal.nersc.gov/project/dune/data/2x2/
 **Files location:**
 
 - All charge flow files | beam-only  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5\_beam\_only/beam/july10\_2024/nominal\_hv  
 - All charge flow files | full files (including beam on and off triggers)  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v5/beam/july10\_2024/nominal\_hv  
 - All light flow files  
   /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_light/REFLOW/v5
 
@@ -37,11 +37,11 @@ https://portal.nersc.gov/project/dune/data/2x2/
   /global/cfs/cdirs/dune/www/data/2x2/sandbox/v4/light\_data/flow\_files
 
 - All charge flow files | beam-only  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4\_beam\_only/beam/july10\_2024/nominal\_hv  
 - All charge flow files | full files (including beam on and off triggers)  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v4/beam/july10\_2024/nominal\_hv  
 - All light flow files  
   /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_light/REFLOW/v4
 
@@ -58,8 +58,8 @@ https://portal.nersc.gov/project/dune/data/2x2/
 **Files location:**
 
 - All charge flow files | beam-only  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july10\_2024
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v3\_beam\_only/beam/july10\_2024/nominal\_hv
 
 
   
@@ -81,11 +81,11 @@ https://portal.nersc.gov/project/dune/data/2x2/
   /global/cfs/cdirs/dune/www/data/2x2/sandbox/v2/light\_data/flow\_files
 
 - All charge flow files | beam-only (Same as v1)  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2\_beam\_only/beam/july10\_2024/nominal\_hv  
 - All charge flow files | full files (including beam on and off triggers) (Same as v1)  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july10\_2024
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v2/beam/july10\_2024/nominal\_hv
 
 
   
@@ -107,11 +107,11 @@ https://portal.nersc.gov/project/dune/data/2x2/
   /global/cfs/cdirs/dune/www/data/2x2/sandbox/v1/light\_data/flow\_files
 
 - All charge flow files | beam-only  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july10\_2024  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1\_beam\_only/beam/july10\_2024/nominal\_hv  
 - All charge flow files | full files (including beam on and off triggers)  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july8\_2024  
-  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july10\_2024
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july8\_2024/nominal\_hv  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v1/beam/july10\_2024/nominal\_hv
 
 **ndlar\_flow commit:** 5f4265dc56d8c28546dcbe2dbdd6e3f0defdaf0b
 
