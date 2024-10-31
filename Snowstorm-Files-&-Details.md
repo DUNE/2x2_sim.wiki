@@ -4,15 +4,15 @@ This page contains details on the Snowstorm samples and production. The Snowstor
 
 ## MiniRun6_Snowstorm_1E19_RHC (v1)
 
-The first Snowstorm samples available based on the software used for MiniRun6 (as much as possible). A total of 100 files were produced, giving 1E18 POT for the initial run. More files may be generated as needed and added to the same file locations.
+This is the first Snowstorm sample, based on the software used for MiniRun6 (as much as possible). A total of 100 files were produced, giving 1E18 POT for the initial run. More files may be generated as needed and added to the same file locations.
 
-Files are currently available only at NERSC. In each directory below there is a sub-directory for each stage of the 2x2 simulation (if present on the cluster). For example, CAFs can be found in `MiniRun6_Snowstorm_1E19_RHC.caf`.
+Files are available at NERSC and FNAL. In each directory below there is a sub-directory for each stage of the 2x2 simulation (if present on the cluster). For example, CAFs can be found in `MiniRun6_Snowstorm_1E19_RHC.caf`.
 
 ### NERSC
 + `/global/cfs/projectdirs/dune/www/data/2x2/simulation/productions/Snowstorm_RHC/MiniRun6_Snowstorm_1E19`
 
 ### FNAL
-+ `Coming soon`
++ `/pnfs/dune/persistent/users/cuddandr/2x2_production/Snowstorm_RHC/MiniRun6_Snowstorm_1E19`
 
 ### Simulation details
 A brief set of points about the simulation:
