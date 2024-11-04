@@ -17,6 +17,7 @@ If it is not specified, the issues listed below affect all MR6 samples. See the 
     ![image (41)](https://github.com/user-attachments/assets/6bc88d40-6f5e-428b-806e-c3209f392590)
   - Charge-light matching reference is broken
   - Flash to light event reference is broken
+  - `tpc` variable in `light/flash/data` is almost always even. When odd, it is always 1.
 - Reconstruction -- SPINE
   - The training sample (mpvmpr) uses old responses
 - Reconstruction -- Pandora
