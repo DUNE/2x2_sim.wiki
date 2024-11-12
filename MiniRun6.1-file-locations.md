@@ -2,7 +2,7 @@
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6.1_1E19_RHC/
 
-MiniRun6.1 is a 1E19 POT sample produced with the same configuration as [MiniRun6](https://github.com/DUNE/2x2_sim/wiki/MiniRun6-file-location) with the addition of [discriminator threshold and ref voltages](https://github.com/DUNE/larnd-sim/pull/241/files) more in line with data. This is equivalent to a larger batch from PicoRun6.1b
+MiniRun6.1 is a 1E19 POT sample produced with the same configuration as [MiniRun6](https://github.com/DUNE/2x2_sim/wiki/MiniRun6-file-location) with the addition of [discriminator threshold and ref voltages](https://github.com/DUNE/larnd-sim/pull/241/files) more in line with data, but the old response. This is equivalent to a larger batch from PicoRun6.1b
 
 The edep-sim and Minerva outputs are frozen and kept from MiniRun5.
 
