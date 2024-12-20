@@ -2,7 +2,7 @@
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6.2_1E19_RHC/
 
-MiniRun6.2 is a 1E19 POT sample produced with the same configuration as [MiniRun6.1](https://github.com/DUNE/2x2_sim/wiki/MiniRun6.1-file-location) with the addition of Stephen's filter and Sindhu's minor correction to FLOW, Minor modifications to SPINE and the addition of Pandora Reco
+MiniRun6.2 is a 1E19 POT sample produced with the same configuration as [MiniRun6.1](https://github.com/DUNE/2x2_sim/wiki/MiniRun6.1-file-locations) with the addition of Stephen's filter and Sindhu's minor correction to FLOW, Minor modifications to SPINE and the addition of Pandora Reco
 
 The edep-sim and Minerva outputs are frozen and kept from MiniRun5.
 Larnd-sim is taken from MiniRun6.1
