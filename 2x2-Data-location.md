@@ -5,6 +5,24 @@
 **Beam-off triggers (forward to pacman io\_group 6):** trigger on light threshold, dominated by cosmic activities\
 https://portal.nersc.gov/project/dune/data/2x2/
 
+**V6.1**  
+**Files location:**
+
+- Sandbox period | charge/light merged | beam-only  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v6.1/flow.beam_only
+- Sandbox period | charge/light merged | full files (including beam on and off triggers)  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v6.1/flow
+
+**ndlar\_flow commit:** 603ce41d7600a3a7a93604840e7e1e99f57b5e45
+
+**Changes compare to the previous version:**
+
+- Charge/light matching
+- Charge noise filter
+- Light calibration
+- Charge gain taken from datasheet
+
+
 **V5**  
 **Files location:**
 
