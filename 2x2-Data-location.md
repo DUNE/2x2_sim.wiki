@@ -5,6 +5,22 @@
 **Beam-off triggers (forward to pacman io\_group 6):** trigger on light threshold, dominated by cosmic activities\
 https://portal.nersc.gov/project/dune/data/2x2/
 
+**V7**  
+**Files location:**
+
+- Sandbox period | charge/light merged | all events  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v7/flow
+- Full dataset | charge/light merged | all events  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v6.1/flow
+
+**ndlar\_flow version:** v1.1.1
+
+**Changes compared to the previous version:**
+
+- ExtTrig-based charge event builder now uses LRS threshold triggers as well as beam triggers
+- As a consequence, now almost all light events are being matched to charge events
+- ExtTrig event builder now includes hits from 7 usec preceding trigger signal (thanks Billy)
+
 **V6.1**  
 **Files location:**
 
