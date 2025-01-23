@@ -11,7 +11,7 @@ https://portal.nersc.gov/project/dune/data/2x2/
 - Sandbox period | charge/light merged | all events  
   /global/cfs/cdirs/dune/www/data/2x2/sandbox/v7/flow
 - Full dataset | charge/light merged | all events  
-  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v6.1/flow
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v7  
 
 **ndlar\_flow version:** v1.1.1
 
