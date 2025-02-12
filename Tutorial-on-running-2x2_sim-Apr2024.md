@@ -90,7 +90,7 @@ The run scripts do not take any command-line arguments. Instead, they are contro
 
 ## Running the chain
 
-The first thing to do is to clone the `2x2_sim` repository. This must be done in a fresh Perlmutter login, not a container. The examples in this tutorial have been tested with the `MiniRun4.5-tutorial` branch. After cloning, we run the `admin/install_everything.sh` to install a handful of dependencies locally into the repository. For convenience, we also define the `TWOBYTWO_SIM` variable to point to the repository. Finally we define and create the output and log directories.
+The first thing to do is to clone the `2x2_sim` repository. The examples in this tutorial have been tested with the `MiniRun4.5-tutorial` branch. After cloning, we run the `admin/install_everything.sh` to install a handful of dependencies locally into the repository. This must be done in a fresh Perlmutter login, not a container. For convenience, we also define the `TWOBYTWO_SIM` variable to point to the repository. Finally we define and create the output and log directories.
 
 ```bash
 git clone -b MiniRun4.5-tutorial https://github.com/DUNE/2x2_sim.git
