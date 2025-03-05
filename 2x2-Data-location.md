@@ -28,8 +28,7 @@ See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
 - ADC droop calibration
 - New SiPM hit finder
-- Event builder updates
-- Channel-by-channel thresholds NOT included
+- Event builder updates (more relevant for FSD than 2x2)
 
 **V7**  
 **Files location:**
