@@ -7,6 +7,15 @@ https://portal.nersc.gov/project/dune/data/2x2/
 
 See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
+**v8**
+**Files location:**
+
+- Full dataset | charge/light merged | all events  
+  /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v8
+
+**ndlar\_flow version:** v1.2.2
+
+
 **V7**  
 **Files location:**
 
