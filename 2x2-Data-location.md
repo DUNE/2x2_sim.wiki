@@ -11,7 +11,7 @@ See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 **Files location:**
 
 - Sandbox period | charge/light merged | all events  
-  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v7/flow
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v8/flow
 - Full dataset | charge/light merged | all events  
   /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v8
 
