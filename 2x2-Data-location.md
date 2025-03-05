@@ -7,14 +7,29 @@ https://portal.nersc.gov/project/dune/data/2x2/
 
 See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
-**v8**
+**V8**  
 **Files location:**
 
+- Sandbox period | charge/light merged | all events  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v7/flow
 - Full dataset | charge/light merged | all events  
   /global/cfs/cdirs/dune/www/data/2x2/nearline/flowed\_charge/REFLOW/v8
 
+**Statistics:**
+
+- 985 files completed, out of 1137
+- [40 files](https://portal.nersc.gov/project/dune/data/2x2/nearline/flowed_charge/REFLOW/v8/failures.crashed.txt) crashed
+- [112 files](https://portal.nersc.gov/project/dune/data/2x2/nearline/flowed_charge/REFLOW/v8/failures.2slow.txt) failed to complete even in 8 hours
+- 40 + 112 = [152 failures](https://portal.nersc.gov/project/dune/data/2x2/nearline/flowed_charge/REFLOW/v8/failures.2slow.txt) in total
+
 **ndlar\_flow version:** v1.2.2
 
+**Changes compared to the previous version:**
+
+- ADC droop calibration
+- New SiPM hit finder
+- Event builder updates
+- Channel-by-channel thresholds NOT included
 
 **V7**  
 **Files location:**
