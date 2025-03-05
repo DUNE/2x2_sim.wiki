@@ -2,7 +2,7 @@
 
 See also:
 - [Run log](https://docs.google.com/spreadsheets/d/1Ud07SpMUjvqOGz_cLeN39IEdSDvmPwirIFvAnUDWkU0)
-- [Run DB](https://docs.google.com/spreadsheets/d/1RaFJW97BC08XAlMV6Gp7mqad2rtdB11g) ([sqlite](https://portal.nersc.gov/project/dune/data/FSD/run_db/fsd_run_db.20241216.sqlite))
+- [Run DB](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
 ## v1
 
