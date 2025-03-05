@@ -5,7 +5,7 @@
 **Beam-off triggers (forward to pacman io\_group 6):** trigger on light threshold, dominated by cosmic activities\
 https://portal.nersc.gov/project/dune/data/2x2/
 
-See also: [Runs database](https://cdcvs.fnal.gov/redmine/projects/argoncube-2x2-demonstrator/wiki/Runs_database)
+See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
 **V7**  
 **Files location:**
