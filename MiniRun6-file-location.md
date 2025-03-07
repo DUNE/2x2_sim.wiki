@@ -28,6 +28,10 @@ Specific status update specific for MiniRun6 are presented here:
 Also see [PicoRun 6.1 file locations and changes](https://github.com/DUNE/2x2_sim/wiki/PicoRun6.1-file-locations).\
 Also see [MiniRun 6 known issues](https://github.com/DUNE/2x2_sim/wiki/MiniRun6-era:-Known-issues-and-WIP-features).
 
+## Bugs
+
+All MiniRun6, 6.1, 6.2, and 6.3 files contain light waveforms that are incorrectly stretched in time by a factor of 10.
+
 ## CAF files
 
 ### FNAL
