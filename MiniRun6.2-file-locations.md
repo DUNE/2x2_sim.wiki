@@ -11,6 +11,10 @@ Larnd-sim is taken from MiniRun6.1
 
 Specific status update specific for MiniRun6.2 are presented here: 
 
+## Bugs
+
+All MiniRun6, 6.1, 6.2, and 6.3 files contain light waveforms that are incorrectly stretched in time by a factor of 10.
+
 ## CAF files
 
 ### FNAL
