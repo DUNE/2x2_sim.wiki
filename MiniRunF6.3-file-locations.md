@@ -1,6 +1,6 @@
 # MiniRunF6.3_1E19_FHC
 
-https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRunF6.3_1E19_RHC/
+https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRunF6.3_1E19_FHC/
 
 MiniRunF6.3 is a 1E19 POT sample produced, starting from GENIE, using FHC NuMI flux files. Software versions are similar to those in MiniRun6.2 (see below).
 
