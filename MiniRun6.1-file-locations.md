@@ -8,7 +8,11 @@ The edep-sim and Minerva outputs are frozen and kept from MiniRun5.
 
 - The hit merger wasn't run on that production so 100% of the files were produced
 
-Specific status update specific for MiniRun6 are presented here: 
+Specific status update specific for MiniRun6 are presented here:
+
+## Bugs
+
+All MiniRun6, 6.1, 6.2, and 6.3 files contain light waveforms that are incorrectly stretched in time by a factor of 10.
 
 ## CAF files
 
