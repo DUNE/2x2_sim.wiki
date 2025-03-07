@@ -1,4 +1,4 @@
-# MiniRunF6.2_1E19_FHC
+# MiniRunF6.3_1E19_FHC
 
 https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRunF6.3_1E19_RHC/
 
