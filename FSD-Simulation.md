@@ -15,3 +15,8 @@ This run is a charge-only simulation sample (light simulation to follow) up to a
 ### Known issues and crashes
 * Segfault in edep-sim simulation for ~30 files. Most likely related to something in the geometry description.
 * CUDA segfault (?) in larnd-sim. Fails at the following line but at a different point each time:
+```
+  File "/pscratch/sd/c/cuddandr/fsd_sim/run-larnd-sim/larnd-sim/cli/simulate_pixels.py", line 1091, in run_simulation
+    pixels_tracks_signals = cp.zeros(len(detector.TIME_TICKS) * int(num_backtrack.sum()))
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^
+```
