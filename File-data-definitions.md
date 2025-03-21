@@ -124,7 +124,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `n_electrons`: (ADD INFO)
 + `n_photons`: (ADD INFO)
 + `pixel_plane`: (ADD INFO)
-+ `t`/`t_start`/`t_end`: (ADD INFO)
++ `t`/`t_start`/`t_end`: arrival time regarding to t0 -- event start time (including the beam width or cosmic time offset etc), filled in larnd-sim. Note t_start/t_end is the early/late end of the segment, which doesn't necessarily correspond to the t0/x/y/z_start and t0/x/y/z_end. 
 
 ## ndlar-flow output
 
