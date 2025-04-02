@@ -4,9 +4,9 @@
 
 ### 2x2
 
-Current release, sqlite: https://portal.nersc.gov/project/dune/data/2x2/DB/RunsDB/releases/mx2x2runs_v0.2_beta1.sqlite
+Current release, sqlite: https://portal.nersc.gov/project/dune/data/2x2/DB/RunsDB/releases/mx2x2runs_v0.2.sqlite
 
-Current release, spreadsheet: https://docs.google.com/spreadsheets/d/1eBlI2VPLtM7Wfg706X43ZEPaczhewK2z
+Current release, spreadsheet: https://docs.google.com/spreadsheets/d/1RI-YyXi994TlXT4gldL99KqONsuyatkjcjKzxupKn3g
 
 ### FSD
 
