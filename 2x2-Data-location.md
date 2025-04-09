@@ -7,6 +7,14 @@ https://portal.nersc.gov/project/dune/data/2x2/
 
 See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
+**V9**
+**Files location:**
+
+- [Sandbox period](https://portal.nersc.gov/project/dune/data/2x2/sandbox/v9)  
+  /global/cfs/cdirs/dune/www/data/2x2/sandbox/v9
+- [Full dataset](https://portal.nersc.gov/project/dune/data/2x2/reflows/v9)  
+  /global/cfs/cdirs/dune/www/data/2x2/reflows/v9
+
 **V8**  
 **Files location:**
 
