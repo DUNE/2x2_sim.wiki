@@ -15,6 +15,8 @@ See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 - [Full dataset](https://portal.nersc.gov/project/dune/data/2x2/reflows/v9)  
   /global/cfs/cdirs/dune/www/data/2x2/reflows/v9
 
+**ndlar\_flow version:** v1.3.0
+
 **V8**  
 **Files location:**
 
