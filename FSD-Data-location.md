@@ -4,6 +4,14 @@ See also:
 - [Run log](https://docs.google.com/spreadsheets/d/1Ud07SpMUjvqOGz_cLeN39IEdSDvmPwirIFvAnUDWkU0)
 - [Run DB](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
+## v2
+
+Location at NERSC:
+- /global/cfs/cdirs/dune/www/data/FSD/reflows/v2
+- https://portal.nersc.gov/project/dune/data/FSD/reflows/v2/
+
+ndlar_flow version used: 1.3.0
+
 ## v1
 
 Location at NERSC:
