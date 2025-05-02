@@ -4,7 +4,7 @@ This page contains details on the Snowstorm samples and production. The Snowstor
 
 ## MiniRun6_Snowstorm_1E19_RHC (v1)
 
-This is the first Snowstorm sample, based on the software used for MiniRun6 (as much as possible). A total of 100 files were produced, giving 1E18 POT for the initial run. More files may be generated as needed and added to the same file locations.
+This is the first Snowstorm sample, based on the software used for MiniRun6 (as much as possible). A total of 256 files were produced, giving 2.56E18 POT for the initial run. More files may be generated as needed and added to the same file locations.
 
 Files are available at NERSC and FNAL. In each directory below there is a sub-directory for each stage of the 2x2 simulation (if present on the cluster). For example, CAFs can be found in `MiniRun6_Snowstorm_1E19_RHC.caf`.
 
@@ -37,7 +37,7 @@ The following parameters were varied in larnd-sim for this production (nominal v
 Parameters were varied according to a Gaussian distribution using the spill ID as the RNG seed. Uncertainties are the following (mostly chosen semi-arbitrarily, with the Birks and W_ion parameters informed by some papers):
 ```
 + E_FIELD: +/- 2%
-+ V_DRIFT: +/- 2% (this is not varied directly, but calculated using the varied e-field)
++ V_DRIFT: +/- 2%
 + E_LIFET: +/- 5%
 + LN_DIFF: +/- 10%
 + TR_DIFF: +/- 10%
@@ -48,6 +48,4 @@ Parameters were varied according to a Gaussian distribution using the spill ID a
 
 The varied parameter values for each spill are saved in the edep-sim HDF5, larnd-sim, ndlar-flow, and (structured) CAFs. For the HDF5 files, there is a new `snowstorm` dataset with the parameter values and the spill ID. For the CAFs, there is a new TTree called `snowstorm` with branches for the parameters and spill ID. In all cases there is one entry per spill.
 
-The spill ID for a given interaction can be calculated using the following:
-`spill_id = i + 1000 * (vertex_id / 10000000) % 100000000`
-where `i` is the current entry/spill when iterating over the `cafTree` in the CAFs and the `vertex_id` can be accessed from `mc.nu` in the StandardRecord. The `event_id` in the MC truth datasets in the HDF5 files is the spill ID.
+The spill ID for a given interaction can retrieved from the Standard Record in the `meta.nd_lar` branch as `event` (so in full `sr->meta.nd_lar.event`.
