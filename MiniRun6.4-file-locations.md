@@ -2,13 +2,21 @@
 
 MiniRun6.4 is a 1E19 POT sample produced, starting from GENIE, using RHC NuMI flux files. 
 
-The base directory where output is stored is:
 
-``https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRunF6.3_1E19_FHC/``
+## CAF files on NERSC
+
+- `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC/run-cafmaker/MiniRun6.4_1E19_RHC.caf_v2`
+
 
 ## Stage-specific subdirectories
 
-* larnd-sim: ``run-larnd-sim/MiniRun6.4_1E19_RHC.larnd/LARNDSIM/0000000/MiniRun6.4_1E19_RHC.larnd.[index].LARNDSIM.hdf5``
+The base directory where output is stored is:
+
+``/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC``
+
+Index runs from `0000000` to `0000999`.
+
+* larnd-sim: `run-larnd-sim/MiniRun6.4_1E19_RHC.larnd/LARNDSIM/0000000/MiniRun6.4_1E19_RHC.larnd.[index].LARNDSIM.hdf5`
 
 * ndlar_flow: ``run-ndlar-flow/MiniRun6.4_1E19_RHC.flow/FLOW/0000000/MiniRun6.4_1E19_RHC.flow.[index].FLOW.hdf5``
 
