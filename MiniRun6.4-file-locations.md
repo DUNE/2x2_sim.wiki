@@ -1,6 +1,6 @@
 # MiniRun6.4_1E19_FHC
 
-MiniRun6.4 is a 1E19 POT sample produced, starting from GENIE, using FHC NuMI flux files. 
+MiniRun6.4 is a 1E19 POT sample produced, starting from GENIE, using RHC NuMI flux files. 
 
 The base directory where output is stored is:
 
