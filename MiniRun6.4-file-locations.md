@@ -1,6 +1,6 @@
 # MiniRun6.4_1E19_FHC
 
-MiniRun6.4 is a 1E19 POT sample produced, starting from GENIE, using RHC NuMI flux files. 
+MiniRun6.4 is a 1E19 POT sample produced, starting from GENIE, using RHC NuMI flux files. It incorporates updates to larnd-sim, ndlar-flow, pandora, and flow2supera.
 
 
 ## CAF files on NERSC
@@ -38,7 +38,7 @@ Index runs from `0000000` to `0000999`.
 - GENIE: 3.04.00*
 - Geant4: 10.7.4* 
 - edep-sim: [3.2.0.2x2.1](https://github.com/lbl-neutrino/edep-sim/tree/3.2.0.2x2.1)*
-- larnd-sim: 0.4.2
+- larnd-sim: [0.4.2](https://github.com/DUNE/larnd-sim/releases/tag/v0.4.2)
 - ndlar_flow: 1.2.0.1 + development up to [commit b8cb5ba7d829375b03b1f55a79534234567b8d86](https://github.com/DUNE/ndlar_flow/commit/b8cb5ba7d829375b03b1f55a79534234567b8d86)
 - flow2supera: 4.1.6 and 4.1.8 ("_v2" files)
 - SPINE: 0.2.3
