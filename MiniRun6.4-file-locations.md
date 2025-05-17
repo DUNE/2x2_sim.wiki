@@ -1,6 +1,6 @@
 # MiniRun6.4_1E19_FHC
 
-MiniRun6.4 is a 1E19 POT sample produced, starting from ndlar-sim, using edepsim output from MiniRun5 based on RHC NuMI flux files. It incorporates updates to larnd-sim, ndlar-flow, pandora, and flow2supera.
+MiniRun6.4 is a 1E19 POT sample produced, starting from ndlar-sim, using edepsim output from MiniRun5 based on RHC NuMI flux files. It incorporates updates to larnd-sim (field response in pixel simulation, threshold updates and channel-by-channel thresholding, fix to drift length), ndlar-flow (optical hit-finding improvements, bug fixes), pandora, and flow2supera.
 
 
 ## CAF files on NERSC
