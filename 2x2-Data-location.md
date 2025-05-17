@@ -7,6 +7,14 @@ https://portal.nersc.gov/project/dune/data/2x2/
 
 See also: [Runs database](https://github.com/DUNE/2x2_sim/wiki/Runs-database)
 
+**V10** 
+
+Location at NERSC:
+- /global/cfs/cdirs/dune/www/data/2x2/reflows/v10
+- https://portal.nersc.gov/project/dune/data/2x2/reflows/v10/
+
+ndlar_flow version used: 1.4.0
+
 **V9**  
 **Files location:**
 
