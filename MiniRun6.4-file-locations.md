@@ -5,7 +5,7 @@ MiniRun6.4 is a 1E19 POT sample produced, starting from ndlar-sim, using edepsim
 
 ## CAF files on NERSC
 
-`/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC/run-cafmaker/MiniRun6.4_1E19_RHC.caf_v2`
+`/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC/MiniRun6.4_1E19_RHC.caf`
 
 
 ## Stage-specific subdirectories
