@@ -2,16 +2,15 @@
 
 MiniRun6.4 is a 1E19 POT sample produced, starting from ndlar-sim, using edepsim output from MiniRun5 based on RHC NuMI flux files. It incorporates updates to larnd-sim (field response in pixel simulation, threshold updates and channel-by-channel thresholding, fix to drift length), ndlar-flow (optical hit-finding improvements, bug fixes), pandora, and flow2supera.
 
+The base directory where stage-specific output is stored is:
+
+`/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC`
+
 
 ## CAF files on NERSC
 
 `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC/MiniRun6.4_1E19_RHC.caf_v2`
 
-## Stage-specific subdirectories
-
-The base directory where output is stored is:
-
-`/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC`
 
 ## Bugs
 
