@@ -8,7 +8,7 @@ The base directory where stage-specific output is stored is:
 
 Access from web:
 
-`https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC`
+[https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC](https://portal.nersc.gov/project/dune/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC)
 
 
 ## CAF files on NERSC
