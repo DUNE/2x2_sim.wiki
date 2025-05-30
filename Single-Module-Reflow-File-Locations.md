@@ -8,6 +8,7 @@ Portal: https://portal.nersc.gov/project/dune/data/Module1/TPC12/reflow-test/
 
 ### v9:
 Pulled develop, changed to external trigger, and aligned with proto_nd_flow configurations. 8a82b62471affa0cb592db7d33193ee8e89c1f7b
+Side note: Based on the gap in prompt hits' charge Q, I think the vref and vcm are set to 1300 and 288 respectively, not as vref (1282.71484375) and vcm (284.27734375) indicated in [this configuration file](https://github.com/DUNE/ndlar_flow/blob/b8cb5ba7d829375b03b1f55a79534234567b8d86/yamls/module1_flow/reco/charge/CalibHitBuilder.yaml#L29C24-L29C99) -- Yifan
 
 ### v8:
 Small set of runs with different triggers. de845cc301171a88abdd11303697f8303006dab8
