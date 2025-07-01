@@ -15,6 +15,9 @@ Access from web:
 
 `/global/cfs/cdirs/dune/www/data/2x2/simulation/productions/MiniRun6.4_1E19_RHC/MiniRun6.4_1E19_RHC.caf_v2`
 
+## CAF files at FNAL
+
+`/exp/dune/data/users/mkramer/prod/MiniRun6.4_1E19_RHC/MiniRun6.4_1E19_RHC.caf_v2`
 
 ## Bugs
 
