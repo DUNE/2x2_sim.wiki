@@ -26,7 +26,7 @@ This run is a charge-only simulation sample (light simulation to follow) up to a
                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^
 ```
 
-## FSD_CosmicRun2 Beta Release (charge+light)
+## FSD_CosmicRun2 (charge-only)
 
 Web link:
 [https://portal.nersc.gov/project/dune/data/FSD/simulation/FSD_CosmicRun2/](https://portal.nersc.gov/project/dune/data/FSD/simulation/FSD_CosmicRun2/)
@@ -34,11 +34,9 @@ Web link:
 NERSC dir:
 `/global/cfs/projectdirs/dune/www/data/FSD/simulation/FSD_CosmicRun2/`
 
-This run includes charge and light simulation up to and including the ndlar-flow stage. Both larnd-sim and ndlar-flow were updated with respect to the previous production, along with an update to the geometry file to fix a crash when running edep-sim.
-
-A total of 32 files were produced for the initial validation of the software configurations. The software commits are subject to change as we merge branches to clean up the repository.
+This simulation sample is *charge-only* and includes several updates to the simulation to fix several bugs and better reflect data-taking conditions. All 512 files completed without issue, and the total sample size is approximately the same as CosmicRun1. Notable changes/fixes include: corrected drift distance, channel-by-channel thresholds, larnd-sim file compression.
 
 ### Software versions/commits
 * 2x2_sim: `c589d95e`
-* larndsim: `781fae13`
-* ndlar_flow: `dedc53e7`
+* larndsim: `cff76999`
+* ndlar_flow: `625d7a33`
