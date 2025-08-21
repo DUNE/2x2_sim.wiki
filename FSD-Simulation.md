@@ -40,3 +40,20 @@ This simulation sample is *charge-only* and includes several updates to the simu
 * 2x2_sim: `c589d95e`
 * larndsim: `cff76999`
 * ndlar_flow: `625d7a33`
+
+## FSD_CosmicRun3 Beta (charge+light)
+
+Web link:
+[https://portal.nersc.gov/project/dune/data/FSD/simulation/FSD_CosmicRun2/](https://portal.nersc.gov/project/dune/data/FSD/simulation/FSD_CosmicRun3/)
+
+NERSC dir:
+`/global/cfs/projectdirs/dune/www/data/FSD/simulation/FSD_CosmicRun3/`
+
+This simulation sample includes charge and light data, however the light data should still be considered in beta-testing (it still needs some additional validation). The files now include SPINE output files along with every preceding step of the simulation chain. Both larnd-sim and nd-flow were updated very close to or at the head of development at the time of production.
+
+The total size is 256 files assuming no failures, which was chosen to produce the sample quickly. There were about 12 job failures during the production across different parts of the simulation chain. A couple larnd-sim crashes, a flow2supera crash, and about 8 SPINE crashes. Log files for these crashes can be found in `failed_logs` in the above directory.
+
+### Software versions/commits
+* 2x2_sim: <TODO>
+* larndsim: `511fabb8` (on `fsd_cosmic_sim` branch)
+* ndlar_flow: `f200798a` (on `fsd_cosmic_sim` branch)
