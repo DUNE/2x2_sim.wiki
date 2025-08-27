@@ -110,7 +110,7 @@ These are the true energy deposits (or energy segments) for active parts of the 
 + `x_end`: the x end position [cm]
 + `y_end`: the y end position [cm]
 + `z_end`: the z end position [cm]
-+ `t0_end`: the start time [us]
++ `t0_end`: the end time [us]
 + `x`: the x mid-point of the segment [cm] -> (x_start + x_end) / 2
 + `y`: the y mid-point of the segment [cm] -> (y_start + y_end) / 2
 + `z`: the z mid-point of the segment [cm] -> (z_start + z_end) / 2
