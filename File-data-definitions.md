@@ -66,6 +66,29 @@ There is one entry per particle in the array. Match `event_id` to find all the p
 + `part_pdg`: the particle PDG code
 + `part_status`: 0 if initial state particle, 1 if final state particle (as defined by GENIE)
 
+### Vertex/event ID cheatsheet
+
+For a MiniRun (i.e. beam) file, in the truth datasets, the `event_id` is the true beam spill ID, defined as
+
+```
+1e3*file_number + (0, 1, 2...)
+```
+
+The vertex_id is more complicated, and is defined roughly as:
+
+```
+1e15*(1 if from_rock_generator else 0) + 1e7*file_number + (0, 1, 2...)
+```
+
+More precisely it's
+
+```
+1e15*(1 if from_rock_generator else 0) + 1e6*genie_file_number + (0, 1, 2...)
+```
+
+For file number 123, the GENIE file numbers are 1230, 1231, ..., 1239, since we merge 20 GENIE/Geant files (10 rock + 10 "fiducial") into each downstream file.
+
+
 ## edep-sim Truth
 
 The edep-sim truth information is organized as two datasets: one for the true particle trajectories and one for the true energy deposits/segments. These datasets are introduced in this form starting with the HDF5 converted edep-sim files and have the same structure for `larndsim` and `ndflow` output (although might have a different top-level name). Both datasets are a near one-to-one translation from the edep-sim ROOT data structures.
